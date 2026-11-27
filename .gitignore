@@ -1,0 +1,24 @@
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Generated vector storage
+storage/*
+
+# Processed data
+data/processed/*
+
+# OS files
+.DS_Store
+Thumbs.db
