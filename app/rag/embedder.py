@@ -62,3 +62,18 @@ class Embedder:
         })
 
         return results
+
+    def embed_query(self, query: str) -> np.ndarray:
+        """将用户问题转换为归一化的 Embedding 向量。"""
+
+        if not query.strip():
+            raise ValueError("Query cannot be empty.")
+
+        embedding = self.model.encode(
+            query,
+            normalize_embeddings=True,
+            show_progress_bar=False,
+            convert_to_numpy=True
+        )
+
+        return embedding
