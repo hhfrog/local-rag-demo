@@ -1,6 +1,6 @@
 
 from sentence_transformers import SentenceTransformer
-
+import numpy as np
 
 class Embedder:
     def __init__(
