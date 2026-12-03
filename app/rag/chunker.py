@@ -52,7 +52,7 @@ class Chunker:
                 heading_stack[:] = heading_stack[:level - 1]
                 heading_stack.append(title)
 
-                current_lines = [line]
+                current_lines = []
 
             else:
                 current_lines.append(line)

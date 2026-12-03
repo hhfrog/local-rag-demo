@@ -32,8 +32,11 @@ class Embedder:
 
             batch = chunks[start:start + self.batch_size]
 
-            texts = [chunk["text"] for chunk in batch]
-
+            texts = [
+                f"Heading: {chunk['heading']}\nContent: {chunk['text']}"
+                for chunk in batch
+            ]
+            
             if any(not text.strip() for text in texts):
                 raise ValueError("Chunk 中存在空文本")
 
@@ -44,7 +47,7 @@ class Embedder:
                 normalize_embeddings=True,
                 show_progress_bar=False,
                 convert_to_numpy=True
-            )
+            ) 
 
             # 将向量添加到原始 Chunk
             for chunk, embedding in zip(batch, embeddings):

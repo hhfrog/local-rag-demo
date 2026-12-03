@@ -20,6 +20,23 @@ class TestChunker(unittest.TestCase):
 
         self.chunker = Chunker(chunk_size=1000)
 
+    def test_consecutive_heading_levels(self):
+        """测试连续多级 Markdown 标题的层级更新"""
+
+        text = (
+            "# 一级标题\n"
+            "## 二级标题\n"
+            "### 三级标题a\n"
+            "正文a\n"
+            "### 三级标题b\n"
+            "正文b\n"
+        )
+
+        chunks = self.chunker.chunk_text(text, "heading_test.md")
+
+        # 检查是否正确生成章节
+        self.assertEqual(len(chunks), 2)
+
     def test_load_four_documents(self):
         """测试四份政策文档是否成功加载"""
 
