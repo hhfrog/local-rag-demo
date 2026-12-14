@@ -14,7 +14,13 @@ class RAGPipeline:
         "return_policy.md",
         "refund_policy.md",
         "shipping_policy.md",
-        "damaged_item_policy.md"
+        "damaged_item_policy.md",
+        "exchange_policy.md",
+        "cancellation_policy.md",
+        "warranty_policy.md",
+        "marketplace_seller_policy.md",
+        "subscription_policy.md",
+        "price_adjustment_policy.md",
     ]
 
     def __init__(
