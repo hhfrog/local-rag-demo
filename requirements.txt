@@ -1,5 +1,6 @@
-
+numpy
+hnswlib
+sentence-transformers
 openai
 python-dotenv
-pypdf
-numpy
+hnswlib

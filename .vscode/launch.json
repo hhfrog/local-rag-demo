@@ -1,6 +1,7 @@
 {
     "version": "0.2.0",
     "configurations": [
+        
         {
             "name": "Debug RAG Tests",
             "type": "debugpy",
@@ -12,7 +13,7 @@
                 "tests",
                 "-v"
             ],
-            "python": "D:\\Anaconda\\envs\\hello-agents\\python.exe",
+            "python": "E:\\conda-envs\\hello-agent\\python.exe",
             "cwd": "${workspaceFolder}",
             "console": "integratedTerminal",
             "justMyCode": true
@@ -25,6 +26,17 @@
             "cwd": "${workspaceFolder}",
             "console": "integratedTerminal",
             "justMyCode": true
+        },
+        {
+        "name": "Debug RAG Main",
+        "type": "debugpy",
+        "request": "launch",
+        "module": "app.main",
+        "python": "E:\\conda-envs\\hello-agent\\python.exe",
+        "cwd": "${workspaceFolder}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "envFile": "${workspaceFolder}/.env"
         }
     ]
 }

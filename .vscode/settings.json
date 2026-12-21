@@ -1,5 +1,5 @@
 {
-    "python.defaultInterpreterPath": "D:\\Anaconda\\envs\\hello-agents\\python.exe",
+    "python.defaultInterpreterPath": "E:\\conda-envs\\hello-agent\\python.exe",
     "python.terminal.activateEnvironment": true,
     "files.autoSave": "afterDelay",
     "editor.minimap.enabled": false,
@@ -15,5 +15,6 @@
     ],
     "python.envFile": "${workspaceFolder}/.env",
     "python-envs.defaultEnvManager": "ms-python.python:conda",
-    "python-envs.defaultPackageManager": "ms-python.python:conda"
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "python.terminal.useEnvFile": true
 }

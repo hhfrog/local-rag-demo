@@ -1,0 +1,2246 @@
+[
+  {
+    "test_id": "CAN-001-T01",
+    "query": "I bought a cup just now, but I don't want it anymore.",
+    "retrieved_chunks": [
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.5805413126945496
+      },
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.5718499422073364
+      },
+      {
+        "heading": "Return Policy > 5. Category-Specific Windows",
+        "text": "The 30-calendar-day window in Section 1 is the ... calendar days until the product category is known.",
+        "score": 0.562952995300293
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.553130567073822
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Worked example: an EEA customer on a standard ... withdrawal claim is still assessed under Section 6.",
+        "score": 0.548863410949707
+      }
+    ],
+    "answer": "Thanks for reaching out! Since you just placed the order, here are the options based on our policies:\n\n- **If the order has not shipped yet** and the carrier hasn’t scanned it, you can request a cancellation. If payment was already captured, the refund would be processed after the cancellation is approved.\n- **If the order has already shipped**, cups are generally treated as standard retail goods, so the default return window is **30 calendar days after delivery**. This assumes the cup is not personalized or customized, because those may be non-returnable.\n\nCould you confirm whether the order has already shipped? That will help determine which option applies to your case.\n\n**Sources:**\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- Return Policy > 5. Category-Specific Windows",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T02",
+    "query": "I ordered this cup five hours ago, and now I've changed my mind.",
+    "retrieved_chunks": [
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6107538342475891
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 8. Concealed Damage Exception DMG-CONCEAL-7D",
+        "text": "Section 2 requires a report within 48 hours ... 7 calendar days of subscription retry code SUB-RETRY-3.",
+        "score": 0.5928188562393188
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.58922278881073
+      },
+      {
+        "heading": "Price Adjustment Policy > 4. Request Contents",
+        "text": "The customer provides the order number, the SKU, ... if a queue would have reviewed it quickly.",
+        "score": 0.588545560836792
+      },
+      {
+        "heading": "Marketplace Seller Policy > 6. Damage and the Wrong Item",
+        "text": "Damaged, missing, or incorrect marketplace goods are reported ... It does not invent a longer report window.",
+        "score": 0.5804252624511719
+      }
+    ],
+    "answer": "Hi—I understand you’ve changed your mind about the cup.\n\nBased on the policy documents I have available, I’m unable to confirm whether this order can be cancelled or returned as a change-of-mind purchase. The retrieved policies cover specific situations such as opened electronics, damaged/incorrect items, restocking fees for certain categories, price adjustments, and marketplace-seller damage reports. They do not include a general cancellation rule or a change-of-mind return rule for a cup ordered a few hours ago.\n\nThis means your cancellation or return eligibility would need further confirmation from customer support. Could you let me know if you would like me to help you with the next step to contact them?\n\nSources reviewed:\n- Return Policy > 9. Opened Electronics after the 2026-11-15 Change\n- Refund Policy > 7. Restocking Fees\n- Damaged, Missing, and Incorrect Items Policy > 8. Concealed Damage Exception DMG-CONCEAL-7D\n- Price Adjustment Policy > 4. Request Contents\n- Marketplace Seller Policy > 6. Damage and the Wrong Item\n\nNone of these sections directly confirm a cancellation or change-of-mind remedy for a cup.",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T03",
+    "query": "I just placed an order, but I don't think I need it anymore.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6655726432800293
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.6531233191490173
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.6503890156745911
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.6458637714385986
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6444903016090393
+      }
+    ],
+    "answer": "I’m sorry you don’t think you need the order anymore. Under the Cancellation Policy, you can request a cancellation as long as the warehouse has not yet handed the parcel to the carrier and there is no carrier acceptance scan.\n\nIf that is the case:\n- If payment has not been captured, the cancellation will stop the capture, and no refund is needed because no funds were taken.\n- If payment has already been captured, the seller will refund the item price and the outbound shipping, and will start that refund within 2 business days after the cancellation/void is approved.\n\nHowever, if the parcel already has a carrier acceptance scan, it cannot be canceled under this policy. If the order is split, each parcel is judged separately: units without an acceptance scan may be canceled, but units already scanned stay in transit and would not be included in the cancellation refund.\n\nI can’t guarantee cancellation until we know whether a carrier acceptance scan exists. Would you like to request cancellation? If so, please provide your order number so we can check the current status.\n\nSources used:\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- Cancellation Policy > 3. Split Orders",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T04",
+    "query": "I bought something a few minutes ago. Can I still stop the order?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7122663259506226
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.711574137210846
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.7080245018005371
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.7029845714569092
+      },
+      {
+        "heading": "Price Adjustment Policy > 4. Request Contents",
+        "text": "The customer provides the order number, the SKU, ... if a queue would have reviewed it quickly.",
+        "score": 0.696429967880249
+      }
+    ],
+    "answer": "You can still request to stop the order, but whether it can still be stopped depends on the order’s current status.\n\nUnder the Cancellation Policy, an order can be voided if the warehouse has not yet handed the parcel to the carrier and no carrier acceptance scan exists. Saying “cancel my order” is treated as that same void request.\n\nHowever, if this is a marketplace seller order, the platform does not directly cancel it. That request goes to the seller, and the platform would only void it if the seller has not confirmed it and the platform can still stop its own payment capture.\n\nTo give you a more specific answer, could you confirm whether this was a marketplace seller order?\n\nSources:\n- cancellation_policy.md — Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md — Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T05",
+    "query": "I don't want the item I just purchased. Is there a way to undo the order?",
+    "retrieved_chunks": [
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.693612813949585
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6809102296829224
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6770111322402954
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.674141526222229
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 4. Missing Items",
+        "text": "If one or more items or accessories are ... product availability and the circumstances of the case.",
+        "score": 0.6730983853340149
+      }
+    ],
+    "answer": "Thank you for reaching out.\n\nYes, you may be able to undo the order if it has not yet been handed to the carrier and there is no carrier acceptance scan. You can request this by sending a message such as “cancel my order.” Under the policy, this is treated as a **VOID-PRESCAN** request even if you do not use the word “void.”\n\nIf your payment was already captured, the seller would refund the captured item price and captured outbound shipping after the void is approved. If payment has not been captured yet, the void would stop the capture, so no refund would be issued because no funds were taken.\n\nIf the parcel already has a carrier acceptance scan, this pre-scan cancellation option would not apply, and further confirmation from customer support would be needed.\n\nCould you check whether your order has already shipped or whether tracking shows a carrier acceptance scan?\n\n**Source:**\n- cancellation_policy.md, Section: Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T06",
+    "query": "I ordered it earlier today, but I regret buying it.",
+    "retrieved_chunks": [
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.5982040166854858
+      },
+      {
+        "heading": "Marketplace Seller Policy > 6. Damage and the Wrong Item",
+        "text": "Damaged, missing, or incorrect marketplace goods are reported ... It does not invent a longer report window.",
+        "score": 0.5947712659835815
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 1. Scope",
+        "text": "This policy applies when customers receive an order ... including incorrect models, colors, sizes, or product types.",
+        "score": 0.5934675931930542
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 8. Concealed Damage Exception DMG-CONCEAL-7D",
+        "text": "Section 2 requires a report within 48 hours ... 7 calendar days of subscription retry code SUB-RETRY-3.",
+        "score": 0.5920494198799133
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.5904954671859741
+      }
+    ],
+    "answer": "I understand you’re regretting the order. Based on the retrieved policy documents, I cannot confirm a same-day cancellation process, because no cancellation-specific policy for an order placed earlier today is included.\n\nIf the order has already shipped and you are asking about a change-of-mind return after delivery, the Refund Policy says a restocking fee may apply depending on the item category and condition:\n\n- Standard apparel change-of-mind returns: no restocking fee, but you would still pay return shipping.\n- ENT-NET30 change-of-mind returns: 15% of the item price.\n- Opened electronics from an order placed before 2026-11-15: 10% of the item price.\n- Confirmed defective, incorrect, or lost packages: no restocking fee.\n\nCould you confirm what item you ordered and whether the order has already shipped? That will help determine the applicable next steps.\n\nSource: Refund Policy, Section 7. Restocking Fees.",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T07",
+    "query": "I just bought a cup, but it's not suitable for me. I don't want it now.",
+    "retrieved_chunks": [
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.5990338325500488
+      },
+      {
+        "heading": "Price Adjustment Policy > 2. Exclusions",
+        "text": "- Code DOTD-NOMATCH: a \"deal of the day\" ... difference, and do not apply the annual-plan formula.",
+        "score": 0.5893505811691284
+      },
+      {
+        "heading": "Return Policy > 5. Category-Specific Windows",
+        "text": "The 30-calendar-day window in Section 1 is the ... calendar days until the product category is known.",
+        "score": 0.588452935218811
+      },
+      {
+        "heading": "Exchange Policy > 2. Eligibility",
+        "text": "- Apparel, footwear, and accessories: one exchange per ... let an electronics line use 30 calendar days.",
+        "score": 0.5874558687210083
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.5824868083000183
+      }
+    ],
+    "answer": "I’m sorry the cup isn’t suitable for you.\n\nBased on the return policy, standard retail goods generally have a **30-calendar-day return window after delivery**. A cup would usually be treated as a standard retail item unless it falls into a special category such as personalized or hygiene-related, which you haven’t mentioned.\n\nSo, if the cup has already been delivered and you are within that 30-day window, it may be eligible for a return, subject to the standard return conditions and approval. If the order has not yet been accepted by the carrier, cancellation may also be an option under the cancellation policy.\n\nCould you confirm whether the order has already been delivered or shipped? That will help determine whether cancellation or a return is the correct route.\n\nSources used:\n- Return Policy > 5. Category-Specific Windows\n- Cancellation Policy",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T08",
+    "query": "I made a purchase by mistake. Can you stop it before it gets here?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7225030660629272
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 3. Damaged Items",
+        "text": "If a product arrives damaged: - Customers should ... is required for a confirmed seller-responsible damage case.",
+        "score": 0.7058486938476562
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.7049022912979126
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.6973206400871277
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.6895133852958679
+      }
+    ],
+    "answer": "Thanks for reaching out. I understand this was an accidental purchase, and I’ll help as much as I can.\n\nUnder our **Cancellation Policy**, an order can be stopped/voided only if the warehouse has not yet handed the parcel to the carrier and there is **no carrier acceptance scan yet**. A message like “cancel my order” is treated as a **VOID-PRESCAN** request when that scan does not yet exist.\n\nIf the order is still eligible:\n- If payment has not been captured, the void stops the capture, so no refund is needed.\n- If payment has already been captured and there is no acceptance scan, the seller would refund the captured item price and captured outbound shipping. That refund is initiated within 2 business days after the void is approved, subject to refund review.\n\nI cannot guarantee it can be stopped without checking the current status. Please provide your **order number**, and I can help determine whether it is still eligible for cancellation before carrier acceptance.\n\nSources used:\n- cancellation_policy.md — Section: Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md — Section: Cancellation Policy",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T09",
+    "query": "I haven't received anything yet, but I already don't want the order.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6402842998504639
+      },
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.6212611198425293
+      },
+      {
+        "heading": "Shipping Policy > 1. Order Processing and Shipment",
+        "text": "- Orders are normally processed within 1–3 business ... promotional events, or periods of high order volume.",
+        "score": 0.6042152643203735
+      },
+      {
+        "heading": "Refund Policy > 6. Refund Status",
+        "text": "A refund request may have one of the ... their order number to check the refund status.",
+        "score": 0.6029520630836487
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "After the first carrier acceptance scan, VOID-PRESCAN is ... order is not voided because tracking is slow.",
+        "score": 0.6029506325721741
+      }
+    ],
+    "answer": "I understand. If your order has not yet been handed to the carrier and there is no carrier acceptance scan yet, you can request cancellation. This is treated as a pre-scan void request.\n\nHowever, whether cancellation is still possible depends on the current shipment status:\n\n- If there is no carrier acceptance scan yet, the cancellation can be processed. If payment has already been captured, the seller would refund the item price and outbound shipping after the void is approved, subject to the refund review process.\n- If the carrier has already scanned the package, the cancellation request would be refused. You would then need to wait for delivery and use the Return Policy if it applies.\n\nTo help you further, please provide your order number and, if available, any tracking information. I can then check whether the order is still eligible for cancellation.\n\nSources:\n- cancellation_policy.md — Section: Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- refund_policy.md — Section: Refund Policy > 6. Refund Status",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T10",
+    "query": "I changed my mind shortly after placing the order. What can I do?",
+    "retrieved_chunks": [
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.7250906825065613
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.6947561502456665
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.6866399049758911
+      },
+      {
+        "heading": "Price Adjustment Policy > 4. Request Contents",
+        "text": "The customer provides the order number, the SKU, ... if a queue would have reviewed it quickly.",
+        "score": 0.6827396154403687
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.6766389608383179
+      }
+    ],
+    "answer": "Thanks for contacting us. Based on the policy documents provided, I can explain what applies to a change-of-mind return, but your exact option depends on your order details.\n\nFirst, the retrieved policies do not clearly cover cancellation before shipment. If you are asking specifically to cancel before the item ships, that would need further confirmation from customer support.\n\nFor a change-of-mind return after delivery, the main rules are:\n\n- We must check the decision order first:\n  - If this is a marketplace seller order, the return would be handled under MKT-001.\n  - If your account code is ENT-NET30, the policy indicates a 60-calendar-day return window and a 15% restocking fee.\n  - If the shipping address is in the EEA or the United Kingdom, there is a 14-calendar-day withdrawal right in addition to any longer store return window.\n- After that, the item category window applies.\n- Standard apparel change-of-mind returns have no restocking fee, but the customer pays return shipping.\n- Opened consumer electronics are not eligible for change-of-mind return if the order was placed on or after 2026-11-15. If the order was placed before that date, opened electronics may be returned within 14 calendar days after delivery with a 10% restocking fee.\n\nTo give you a more precise answer, I would need to know:\n- whether this is a marketplace seller order,\n- your account code if applicable,\n- the shipping country,\n- the item category, and\n- whether the item has been opened or delivered.\n\nPlease provide those details so I can check the correct return path for you.\n\nSources:\n- return_policy.md, Return Policy > 9. Opened Electronics after the 2026-11-15 Change\n- return_policy.md, Return Policy > 10. Decision Order\n- refund_policy.md, Refund Policy > 7. Restocking Fees",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T11",
+    "query": "I bought this during a promotional event, but I don't want it anymore.",
+    "retrieved_chunks": [
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6208531856536865
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.6077617406845093
+      },
+      {
+        "heading": "Return Policy > 5. Category-Specific Windows",
+        "text": "The 30-calendar-day window in Section 1 is the ... calendar days until the product category is known.",
+        "score": 0.599474310874939
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.5940564870834351
+      },
+      {
+        "heading": "Price Adjustment Policy > 2. Exclusions",
+        "text": "- Code DOTD-NOMATCH: a \"deal of the day\" ... difference, and do not apply the annual-plan formula.",
+        "score": 0.591796875
+      }
+    ],
+    "answer": "Hello! I’m sorry you don’t want the item anymore. To give you accurate next steps, I need a bit more information because the options depend on the product type, order status, and condition.\n\nBased on the provided policies:\n\n- **If the order has not yet been handed to the carrier** and there is no carrier acceptance scan, you may be able to request a cancellation/void.\n- **If the item has already been delivered**, return eligibility depends on the category:\n  - **Apparel, footwear, accessories**: generally returnable within 30 calendar days if unused, unwashed, and with original tags.\n  - **Consumer electronics**: returnable within 14 calendar days only while the factory seal is intact. Opened electronics follow Section 9; for orders placed on or after 2026-11-15, opened electronics are not eligible for change-of-mind return.\n  - **Perishable, hygiene, and intimate products**: not returnable once the seal is broken.\n  - **Personalized/customized products**: non-returnable.\n  - **Digital download codes/software license keys**: not returnable after the code has been revealed.\n\nA promotional event alone is not enough in these policy documents to determine whether the item can be returned.\n\nCould you tell me:\n- What type of item this is?\n- Whether it has shipped or been delivered?\n- If delivered, when it was delivered and whether it is still unopened/sealed/unused?\n\nSources:\n- return_policy.md > Return Policy > 5. Category-Specific Windows\n- return_policy.md > Return Policy > 9. Opened Electronics after the 2026-11-15 Change\n- cancellation_policy.md > Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T12",
+    "query": "I placed my order during the big sale a few hours ago. Can I still stop it?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.714418888092041
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.7065284252166748
+      },
+      {
+        "heading": "Price Adjustment Policy > 2. Exclusions",
+        "text": "- Code DOTD-NOMATCH: a \"deal of the day\" ... difference, and do not apply the annual-plan formula.",
+        "score": 0.6882206201553345
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6880895495414734
+      },
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.6849352121353149
+      }
+    ],
+    "answer": "You may still be able to stop your order, but it depends on the order status and whether it was sold by the platform or a marketplace seller.\n\nUnder the Cancellation Policy, a customer may request a void if the order has not yet been handed to the carrier and no carrier acceptance scan exists. If payment was already captured and the void is approved, the seller refunds the captured item price and captured outbound shipping.\n\nHowever, if this is a marketplace seller order, the platform does not directly cancel it; the request goes to the seller. The platform can only void a marketplace order when the seller has not confirmed it and the platform’s own payment capture can still be stopped.\n\nSo, a few hours after ordering, it may still be possible, but I cannot guarantee it without knowing whether the order is a marketplace seller order and whether a carrier acceptance scan already exists. Could you check whether your order is sold by the platform or a marketplace seller, and whether tracking already shows a carrier scan?\n\nSources:\n- cancellation_policy.md — Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md — Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T13",
+    "query": "I purchased it as part of a promotional activity, and now I've changed my mind.",
+    "retrieved_chunks": [
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6375832557678223
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.6019126176834106
+      },
+      {
+        "heading": "Price Adjustment Policy > 4. Request Contents",
+        "text": "The customer provides the order number, the SKU, ... if a queue would have reviewed it quickly.",
+        "score": 0.5933452844619751
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.5897660255432129
+      },
+      {
+        "heading": "Marketplace Seller Policy > 6. Damage and the Wrong Item",
+        "text": "Damaged, missing, or incorrect marketplace goods are reported ... It does not invent a longer report window.",
+        "score": 0.5867723226547241
+      }
+    ],
+    "answer": "Thanks for reaching out. Based on the policy documents provided, whether a change-of-mind return is possible depends mainly on the item type, condition, and order date — not specifically on whether it was purchased as part of a promotion.\n\nFor example:\n\n- Opened consumer electronics ordered on or after 2026-11-15 are not eligible for a change-of-mind return.\n- Opened consumer electronics ordered before 2026-11-15 may be returned within 14 calendar days after delivery, subject to a 10% restocking fee.\n- Standard apparel change-of-mind returns may have no restocking fee, but return shipping may still apply.\n\nThe retrieved documents do not contain a special rule that changes change-of-mind return eligibility just because an item was bought under a promotional activity. Therefore, I cannot confirm how the promotion affects your return from these documents alone.\n\nCould you let me know the item category, whether it has been opened or used, and the order date? That will help determine which policy applies, or whether this needs further confirmation from customer support.\n\nSources used:\n- return_policy.md — Return Policy > 9. Opened Electronics after the 2026-11-15 Change\n- refund_policy.md — Refund Policy > 7. Restocking Fees",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T14",
+    "query": "I ordered something during the flash sale, but I regret buying it.",
+    "retrieved_chunks": [
+      {
+        "heading": "Price Adjustment Policy > 2. Exclusions",
+        "text": "- Code DOTD-NOMATCH: a \"deal of the day\" ... difference, and do not apply the annual-plan formula.",
+        "score": 0.6279972791671753
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.6125593781471252
+      },
+      {
+        "heading": "Marketplace Seller Policy > 6. Damage and the Wrong Item",
+        "text": "Damaged, missing, or incorrect marketplace goods are reported ... It does not invent a longer report window.",
+        "score": 0.6103081107139587
+      },
+      {
+        "heading": "Exchange Policy > 4. Stock and the Move to a Return",
+        "text": "If the requested size or color is not ... exchange request does not freeze the return deadline.",
+        "score": 0.6064130067825317
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 9. Evidence Codes",
+        "text": "The support team stores one evidence code on ... the opened inner seal. Required to open DMG-CONCEAL-7D.",
+        "score": 0.6052016615867615
+      }
+    ],
+    "answer": "Hello. Based on the policy documents I have, I cannot confirm a return or refund for an item you regret buying during a flash sale. The retrieved policies do not include a general “change of mind” or buyer’s remorse return/cancellation rule.\n\nThe policies I reviewed cover price adjustment exclusions for flash sale prices, damaged/missing/incorrect item claims, marketplace seller reporting, and exchange-to-return rules. None of them state that you may cancel or return a flash sale order simply because you no longer want it.\n\nThis means your request would need further confirmation from customer support. If there is a specific issue with the order, such as damage, a missing item, or an incorrect item, please let me know and I can check the applicable policy for that situation.\n\nPolicy sources used: None directly support a change-of-mind return or refund. Reviewed sections include:\n- price_adjustment_policy.md — Price Adjustment Policy > 2. Exclusions\n- damaged_item_policy.md — Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items; 9. Evidence Codes\n- marketplace_seller_policy.md — Marketplace Seller Policy > 6. Damage and the Wrong Item\n- exchange_policy.md — Exchange Policy > 4. Stock and the Move to a Return",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T15",
+    "query": "I paid for my order during the special promotion. Is there still a chance to cancel?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7331998348236084
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.7110612988471985
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7027167081832886
+      },
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.7023705244064331
+      },
+      {
+        "heading": "Price Adjustment Policy > 4. Request Contents",
+        "text": "The customer provides the order number, the SKU, ... if a queue would have reviewed it quickly.",
+        "score": 0.6974139213562012
+      }
+    ],
+    "answer": "Hi! Based on the Cancellation Policy, there may still be a chance to cancel if your order is a one-time storefront order and the parcel has not yet received a carrier acceptance scan.\n\nIf there is no carrier acceptance scan yet, a message saying “cancel my order” is treated as a void request. The policy says:\n\n- If payment has not been captured, the void stops the capture.\n- If payment has been captured and there is still no acceptance scan, the seller refunds the captured item price and captured outbound shipping, and must initiate that refund within 2 business days after the void is approved.\n\nHowever, if the carrier has already accepted/scanned the parcel, cancellation under this policy would no longer be available.\n\nThe retrieved policies do not say that paying during a special promotion changes these cancellation conditions. If this was a marketplace seller order, the cancellation path is different under the policy.\n\nTo check your specific situation, please confirm whether the order has already received a carrier acceptance scan, or provide your order number if you’d like more detailed help.\n\nSources:\n- Cancellation Policy > Cancellation Policy\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T16",
+    "query": "I bought it during the shopping festival, but I don't need it now.",
+    "retrieved_chunks": [
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6027544736862183
+      },
+      {
+        "heading": "Return Policy > 5. Category-Specific Windows",
+        "text": "The 30-calendar-day window in Section 1 is the ... calendar days until the product category is known.",
+        "score": 0.5928304195404053
+      },
+      {
+        "heading": "Price Adjustment Policy > 2. Exclusions",
+        "text": "- Code DOTD-NOMATCH: a \"deal of the day\" ... difference, and do not apply the annual-plan formula.",
+        "score": 0.5845029354095459
+      },
+      {
+        "heading": "Return Policy > 1. Return Eligibility",
+        "text": "Customers can request a return within 30 calendar ... All accessories and included items must be returned.",
+        "score": 0.5816599130630493
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.58102947473526
+      }
+    ],
+    "answer": "Thanks for reaching out. I’d be happy to help, but I need a few more details about your order to give you a definite answer.\n\nBased on the policies provided:\n\n- If your order has not yet been handed to the carrier and there is no carrier acceptance scan, you may request a cancellation/void.\n- If the item has already been delivered, return eligibility depends on the product category and condition.\n- The default return window is 30 calendar days after delivery, and the item generally must be unused, in its original packaging, and include all accessories.\n- Consumer electronics have a shorter 14-calendar-day return window and must still have the factory seal intact.\n- For opened consumer electronics ordered on or after 2026-11-15, a change-of-mind return is not eligible.\n- Some categories, such as personalized items or items with broken seals, may not be returnable.\n\nTo check your options, please confirm:\n\n1. What type of item did you order?\n2. Has it shipped or been delivered yet?\n3. If delivered, is it unused and still in original packaging with seals/tags intact?\n4. What was the order date?\n\nOnce I have that information, I can tell you which policy applies.\n\nSources used:\n- return_policy.md — Return Policy > 1. Return Eligibility\n- return_policy.md — Return Policy > 5. Category-Specific Windows\n- return_policy.md — Return Policy > 9. Opened Electronics after the 2026-11-15 Change\n- cancellation_policy.md — Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T17",
+    "query": "I just placed an order during the discount event. Can the warehouse hold it?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 2. Operations Hold CAN-HOLD-24",
+        "text": "During a stated promotional event, the warehouse may ... EX-4021, and it is not chargeback code CB-HOLD.",
+        "score": 0.7647449970245361
+      },
+      {
+        "heading": "Marketplace Seller Policy > 4. When the Platform Steps In",
+        "text": "The platform does not issue a marketplace refund ... refund so the customer is not paid twice.",
+        "score": 0.6962298154830933
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.695068895816803
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.68605637550354
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6859734058380127
+      }
+    ],
+    "answer": "Thanks for reaching out.\n\nBased on the Cancellation Policy, during a stated promotional event, the warehouse **may** apply hold code **CAN-HOLD-24** for 24 hours after payment capture. This means a short operational hold is possible, but it is not guaranteed, and I cannot confirm from the policy alone whether it will be applied to your specific order.\n\nIf you are hoping to cancel before shipment, a void request is only on time before the carrier acceptance scan exists.\n\nFor confirmation about your particular order and whether a hold can be applied, please contact customer support with your order number.\n\nSources:\n- cancellation_policy.md, Cancellation Policy > 2. Operations Hold CAN-HOLD-24\n- cancellation_policy.md, Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T18",
+    "query": "I made a purchase during the promotion, but the package hasn't been accepted by the carrier yet.",
+    "retrieved_chunks": [
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.7024333477020264
+      },
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.6988121271133423
+      },
+      {
+        "heading": "Shipping Policy > 3. Tracking Information",
+        "text": "- Customers can use the tracking number provided ... customers may contact the support team for assistance.",
+        "score": 0.6951963901519775
+      },
+      {
+        "heading": "Shipping Policy > 1. Order Processing and Shipment",
+        "text": "- Orders are normally processed within 1–3 business ... promotional events, or periods of high order volume.",
+        "score": 0.6847598552703857
+      },
+      {
+        "heading": "Refund Policy > 6. Refund Status",
+        "text": "A refund request may have one of the ... their order number to check the refund status.",
+        "score": 0.6734676957130432
+      }
+    ],
+    "answer": "Thank you for reaching out.\n\nBased on our Shipping Policy, orders are normally processed within 1–3 business days after payment confirmation. However, during holidays, promotional events, or periods of high order volume, orders may require additional processing time.\n\nAn order is not considered shipped until the seller hands the package to the shipping carrier. Since your package has not yet been accepted by the carrier, it may still be in processing. If it has been longer than expected and you have not received a shipping confirmation with tracking, please provide your order number so we can look into the status further.\n\nSources:  \n- shipping_policy.md > Shipping Policy > 1. Order Processing and Shipment",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T19",
+    "query": "Does the promotional period give me extra time to stop my order?",
+    "retrieved_chunks": [
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.7419750690460205
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.7152936458587646
+      },
+      {
+        "heading": "Cancellation Policy > 2. Operations Hold CAN-HOLD-24",
+        "text": "During a stated promotional event, the warehouse may ... EX-4021, and it is not chargeback code CB-HOLD.",
+        "score": 0.7004965543746948
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Worked example: an EEA customer on a standard ... withdrawal claim is still assessed under Section 6.",
+        "score": 0.6985642313957214
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.6958688497543335
+      }
+    ],
+    "answer": "Based on the provided policy documents, the promotional period **may** give you a limited extra window to stop an order, but only under specific conditions.\n\nDuring a stated promotional event, the warehouse may apply hold code **CAN-HOLD-24** for 24 hours after payment capture. In that case, a **VOID-PRESCAN** request to stop the order is considered on time **if the carrier has still not accepted the parcel**.\n\nHowever, this promotional hold **does not** add 24 hours after the carrier has already accepted the parcel. It also does not extend the return window, cancel a marketplace seller order, or terminate a subscription renewal.\n\nSo, if this is a one-time order and the carrier has not yet accepted it, the promotional period may help. If the carrier has already accepted it, the promotional period would not give you extra time.\n\nIf you’re asking about stopping a subscription renewal instead, the Subscription Policy requires you to request the stop at least 24 hours before the next renewal timestamp.\n\nSources used:\n- Cancellation Policy > 2. Operations Hold CAN-HOLD-24\n- Cancellation Policy > 4. What This Policy Does Not Do\n- Subscription Policy > 2. Stopping a Monthly Renewal",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T20",
+    "query": "I paid during the sale, and my order seems to be waiting at the warehouse. Can I still cancel?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7507110834121704
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7124240398406982
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.6982413530349731
+      },
+      {
+        "heading": "Refund Policy > 6. Refund Status",
+        "text": "A refund request may have one of the ... their order number to check the refund status.",
+        "score": 0.6977717280387878
+      },
+      {
+        "heading": "Marketplace Seller Policy > 4. When the Platform Steps In",
+        "text": "The platform does not issue a marketplace refund ... refund so the customer is not paid twice.",
+        "score": 0.6956659555435181
+      }
+    ],
+    "answer": "Yes, if your order is still waiting at the warehouse and the parcel has not yet been handed to the carrier or received a carrier acceptance scan, you can still request cancellation.\n\nSince you already paid, the relevant policy says that if payment has been captured but there is no carrier acceptance scan, the seller refunds the captured item price and captured outbound shipping. The refund is initiated within 2 business days after the cancellation/void is approved, and it still goes through the normal refund review process.\n\nOne thing to keep in mind: if this is a marketplace seller order, cancellation may need to go to the seller rather than being canceled directly by the platform, unless the seller has not confirmed it and the platform’s payment capture can still be stopped.\n\nIf you’re unsure whether your order has a carrier acceptance scan, or whether it is a marketplace seller order, you can contact customer support with your order number for confirmation.\n\nSources:\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T21",
+    "query": "I placed the order during Black Friday, but I want to cancel it now.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7109436392784119
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.70444256067276
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.701519250869751
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.6969774961471558
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.692795991897583
+      }
+    ],
+    "answer": "Thanks for reaching out. Based on the Cancellation Policy, you can request cancellation as a **void** if the warehouse has not yet handed the parcel to the carrier and no carrier acceptance scan exists. A message saying “cancel my order” is treated as a **VOID-PRESCAN** request in that pre-scan situation.\n\nIf your payment has not been captured yet, the void would stop the capture, and no refund would be needed. If payment was already captured but there is still no carrier acceptance scan, the seller would refund the captured item price and captured outbound shipping, initiated within 2 business days after the void is approved. Refund review still follows Refund Policy Section 4.\n\nHowever, there are important limits:\n- If the parcel already has a carrier acceptance scan, this cancellation policy would no longer apply.\n- If this is a **marketplace seller order**, the platform does not cancel it under this policy. That request goes to the seller under **MKT-001**, and the platform may only void it when the seller has not confirmed it and the platform’s own payment capture can still be stopped.\n\nTo give you a more specific next step, could you confirm whether your order is a storefront order or a marketplace seller order, and whether the tracking already shows a carrier acceptance scan?\n\nSources used:\n- cancellation_policy.md > Cancellation Policy\n- cancellation_policy.md > Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md > Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T22",
+    "query": "I bought it in the Black Friday sale. Can you still stop the shipment?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.695642352104187
+      },
+      {
+        "heading": "Marketplace Seller Policy > 4. When the Platform Steps In",
+        "text": "The platform does not issue a marketplace refund ... refund so the customer is not paid twice.",
+        "score": 0.6909295916557312
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6895919442176819
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.6825952529907227
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6790657639503479
+      }
+    ],
+    "answer": "Based on the cancellation policy, you can still ask to cancel/void the order as long as the warehouse has not handed the parcel to the carrier and there is no carrier acceptance scan.\n\nIf that condition is met:\n- If payment has not been captured, the void stops the capture, so no refund is issued.\n- If payment has already been captured, the seller refunds the captured item price and captured outbound shipping within 2 business days after the void is approved.\n\nIf the carrier already has the package or an acceptance scan exists, this cancellation/void option no longer applies.\n\nAlso, if this was a marketplace seller order, the platform can only void it when the seller has not confirmed the order and the platform’s own payment capture can still be stopped. Otherwise, the cancellation request goes to the seller under MKT-001.\n\nTo confirm what is possible, could you tell me whether your order is a marketplace seller order and whether tracking already shows a carrier acceptance scan?\n\nSources:\n- cancellation_policy.md, Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md, Cancellation Policy > 4. What This Policy Does Not Do\n- marketplace_seller_policy.md, Marketplace Seller Policy > 4. When the Platform Steps In",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T23",
+    "query": "I bought three items, but I only want to cancel one of them.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.6623495817184448
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.6582120656967163
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6560156345367432
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.6540449857711792
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6451435089111328
+      }
+    ],
+    "answer": "Thanks for reaching out. Based on the Cancellation Policy, whether you can cancel just one of the three items depends mainly on two things:\n\n1. Whether the item you want to cancel has already received a carrier acceptance scan.\n2. Whether the items are being shipped separately or as one parcel.\n\nIf the order is split into separate parcels, each parcel is judged by its own acceptance scan. That means an item in a parcel with no carrier acceptance scan may still be cancelled, while items in parcels that already have a scan would remain in transit.\n\nHowever, if all three items are in one parcel, the provided policy does not clearly confirm whether a single item within that parcel can be cancelled separately. That would need further confirmation from customer support.\n\nAlso, if this was a marketplace seller order, cancellation requests go to the seller rather than being handled directly under this cancellation policy.\n\nTo give you a more specific answer, could you confirm whether the items are shipping together or separately, and whether you already see a tracking scan?\n\nSources:\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- Cancellation Policy > 3. Split Orders\n- Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T24",
+    "query": "I don't want one of the three products in my order anymore.",
+    "retrieved_chunks": [
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 1. Scope",
+        "text": "This policy applies when customers receive an order ... including incorrect models, colors, sizes, or product types.",
+        "score": 0.6433851718902588
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.6341755390167236
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 4. Missing Items",
+        "text": "If one or more items or accessories are ... product availability and the circumstances of the case.",
+        "score": 0.6285730600357056
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.6284854412078857
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.628424882888794
+      }
+    ],
+    "answer": "Thanks for reaching out. Whether the unwanted product can be removed from your order depends on its shipment status.\n\nBased on the Cancellation Policy for split orders:\n\n- Each parcel is judged by its own carrier acceptance scan.\n- If the unit you no longer want has **no acceptance scan yet**, it may be eligible for cancellation under the Cancellation Policy.\n- If that unit **already has an acceptance scan**, it will stay in transit and is **not included** in a void refund.\n- Any refund would cover only the terminated units and the outbound shipping charged for those units, not shipping for a parcel already in transit.\n\nSo I need to check whether the specific item you want to remove has already been accepted by the carrier. Could you please provide your order number and let me know which product you no longer want?\n\nSources used:\n- Cancellation Policy > 3. Split Orders\n- Shipping Policy > 9. Split Shipments",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T25",
+    "query": "Can I stop just one item instead of cancelling the whole order?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7227275967597961
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.7131497859954834
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.6984262466430664
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.696221113204956
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.6896053552627563
+      }
+    ],
+    "answer": "Thanks for reaching out.\n\nBased on the Cancellation Policy, this may be possible if your order has been split into multiple parcels. Each parcel is judged by its own carrier acceptance scan:\n\n- Items/units that have **no carrier acceptance scan** may be terminated using the pre-scan cancellation process.\n- Items/units that **already have an acceptance scan** are already in transit and cannot be stopped through cancellation.\n- The refund would cover only the terminated units and the outbound shipping charged for those units.\n\nIf your order is not split, or if the item you want to stop already has a carrier acceptance scan, the policy does not clearly allow cancelling just one item. In that case, this would need further confirmation from customer support.\n\nCould you confirm whether your order was split into multiple parcels, and whether the item you want to stop has already been handed to the carrier?\n\n**Sources used:**\n- cancellation_policy.md — Cancellation Policy > 3. Split Orders\n- cancellation_policy.md — Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T26",
+    "query": "I ordered several things together, but I changed my mind about one product.",
+    "retrieved_chunks": [
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.6851984262466431
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 1. Scope",
+        "text": "This policy applies when customers receive an order ... including incorrect models, colors, sizes, or product types.",
+        "score": 0.6719387769699097
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 4. Missing Items",
+        "text": "If one or more items or accessories are ... product availability and the circumstances of the case.",
+        "score": 0.6508936882019043
+      },
+      {
+        "heading": "Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+        "text": "Effective for orders placed on or after 2026-11-15, ... 6. Withdrawal is not a change-of-mind store return.",
+        "score": 0.6465563774108887
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 3. Damaged Items",
+        "text": "If a product arrives damaged: - Customers should ... is required for a confirmed seller-responsible damage case.",
+        "score": 0.6461974382400513
+      }
+    ],
+    "answer": "Thank you for reaching out! Based on the policy documents provided, here is what I can tell you:\n\nIf the item you changed your mind about is an **opened consumer electronic**:\n\n- For orders placed **on or after 2026-11-15**, an opened consumer-electronics item is **not eligible** for a change-of-mind return.\n- For orders placed **before 2026-11-15**, the earlier rule applies: the opened electronics item may be returned within **14 calendar days after delivery**, and a **10% restocking fee** would be deducted from the item price.\n\nIf your item is **not an opened consumer electronic**, the provided policy documents do not contain enough information about change-of-mind returns for that type of product. This would need further confirmation from customer support.\n\nTo help you more precisely, could you confirm:\n- What type of product it is?\n- Whether it has been opened?\n- When the order was placed?\n\nSources used:\n- Return Policy > 9. Opened Electronics after the 2026-11-15 Change",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T27",
+    "query": "My order is coming in separate packages. Can I cancel one package?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7361303567886353
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.7336229681968689
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6952135562896729
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 4. Missing Items",
+        "text": "If one or more items or accessories are ... product availability and the circumstances of the case.",
+        "score": 0.6849417686462402
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.6811650991439819
+      }
+    ],
+    "answer": "Thanks for reaching out. If your order is being sent in separate packages, each package is handled based on its own carrier acceptance scan.\n\nYou may be able to cancel one package if that package has not received a carrier acceptance scan yet. A cancellation request for a package without an acceptance scan is treated as a void request. The refund would cover only the cancelled units and the outbound shipping charged for those units.\n\nHowever, if the package you want to cancel already has a carrier acceptance scan, it cannot be cancelled under the Cancellation Policy and will continue in transit. In that case, its shipping would not be refunded.\n\nPlease check the tracking status for the specific package you want to cancel. If you can share the tracking number, I can help you review it further.\n\nSources:\n- Cancellation Policy > 3. Split Orders\n- Shipping Policy > 9. Split Shipments\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T28",
+    "query": "I received a shipping update for one package, but the other one hasn't moved. Can I still stop the second one?",
+    "retrieved_chunks": [
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.7389388084411621
+      },
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.7193968296051025
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.7003446817398071
+      },
+      {
+        "heading": "Shipping Policy > 6. Incorrect Delivery Information",
+        "text": "Customers are responsible for providing accurate shipping information ... due to incorrect information provided by the customer.",
+        "score": 0.6952919960021973
+      },
+      {
+        "heading": "Shipping Policy > 3. Tracking Information",
+        "text": "- Customers can use the tracking number provided ... customers may contact the support team for assistance.",
+        "score": 0.6912164688110352
+      }
+    ],
+    "answer": "Hello—I understand your concern about the second package.\n\nUnder the Shipping Policy for split shipments, each parcel has its own tracking number and is handled separately. Whether you can still stop or cancel the second package depends on its current shipment status:\n\n- If the second package has **not yet received a carrier acceptance scan**, cancellation/refund handling would follow **Cancellation Policy CAN-001**.\n- If the second package **already has an acceptance scan**, it is **not cancelled under that policy**.\n\nThe retrieved policy documents do not include the full Cancellation Policy CAN-001, so I cannot confirm here whether your second package can still be stopped. This would need to be checked with customer support based on the carrier status.\n\nI recommend checking the second package’s tracking information. If it has not updated for more than 5 consecutive business days, you may contact support for assistance with the shipment status.\n\nSources:\n- shipping_policy.md > Shipping Policy > 9. Split Shipments\n- shipping_policy.md > Shipping Policy > 3. Tracking Information\n- shipping_policy.md > Shipping Policy > 5. Lost Packages",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T29",
+    "query": "Part of my order is already on the way, but I don't want the rest anymore.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.669752836227417
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.669025719165802
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.65654057264328
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.6288001537322998
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 1. Scope",
+        "text": "This policy applies when customers receive an order ... including incorrect models, colors, sizes, or product types.",
+        "score": 0.6221463084220886
+      }
+    ],
+    "answer": "Thanks for reaching out.\n\nSince part of your order is already on the way, those units with a carrier acceptance scan will stay in transit and cannot be cancelled under the Cancellation Policy.\n\nFor the rest of your order:\n\n- If those remaining units do **not** yet have a carrier acceptance scan, you may request cancellation.  \n- The refund would cover only the cancelled units and the outbound shipping charged for those units.  \n- It would **not** refund shipping for a parcel that is already in transit.  \n- If payment was already captured, the refund would be initiated within 2 business days after the void is approved, subject to the normal refund review process.\n\nIf the remaining units already have an acceptance scan, they would also stay in transit and would not be included in the cancellation refund.\n\nWould you like me to help check whether the remaining units are still eligible for cancellation?\n\nSources used:\n- Cancellation Policy > 3. Split Orders\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- Shipping Policy > 9. Split Shipments",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T30",
+    "query": "I only want to keep two items. Can you remove the third one?",
+    "retrieved_chunks": [
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 4. Missing Items",
+        "text": "If one or more items or accessories are ... product availability and the circumstances of the case.",
+        "score": 0.6479774117469788
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 1. Scope",
+        "text": "This policy applies when customers receive an order ... including incorrect models, colors, sizes, or product types.",
+        "score": 0.6388752460479736
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.6385858654975891
+      },
+      {
+        "heading": "Exchange Policy > 6. Boundary with Other Policies",
+        "text": "- Damage, missing pieces, and wrong items follow ... CAN-001. There is nothing to exchange before dispatch.",
+        "score": 0.630329966545105
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.6303088665008545
+      }
+    ],
+    "answer": "Based on the policy documents provided, I cannot confirm that the third item can be removed from your order. The available policies cover damaged, missing, or incorrect items, exchanges, and split shipment situations—not removing an item because you only want to keep two items.\n\nCancelling or removing an item from an order would follow the Cancellation Policy, which is not included in the documents I have. I recommend contacting customer support directly so they can check your order status and confirm whether the item can still be cancelled or removed.\n\nSource used:\n- Exchange Policy > 6. Boundary with Other Policies",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T31",
+    "query": "One item in my order is no longer needed. Do I have to cancel everything?",
+    "retrieved_chunks": [
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 4. Missing Items",
+        "text": "If one or more items or accessories are ... product availability and the circumstances of the case.",
+        "score": 0.7511211633682251
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7410913705825806
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7336442470550537
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7325021028518677
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.7246674299240112
+      }
+    ],
+    "answer": "Based on the cancellation policy, you do **not necessarily have to cancel the entire order**.\n\nIf your order is split into multiple parcels, each parcel is handled separately based on whether it has a carrier acceptance scan:\n\n- If the unwanted item is in a parcel that **has not yet been handed to the carrier and has no acceptance scan**, that parcel/those units may be cancelled.\n- If the unwanted item is in a parcel that **already has an acceptance scan**, it will stay in transit and cannot be included in the cancellation refund.\n\nHowever, if the unwanted item is not in a separate unshipped parcel — for example, it is combined with other items in the same parcel — the policy does not clearly state that you can remove just one item from that parcel. In that case, the issue would require further confirmation from customer support.\n\nSources:\n- cancellation_policy.md > Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md > Cancellation Policy > 3. Split Orders\n- cancellation_policy.md > Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T32",
+    "query": "I bought a few things together, but I only want to get rid of one.",
+    "retrieved_chunks": [
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 4. Missing Items",
+        "text": "If one or more items or accessories are ... product availability and the circumstances of the case.",
+        "score": 0.5976779460906982
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.5869609117507935
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 3. Damaged Items",
+        "text": "If a product arrives damaged: - Customers should ... is required for a confirmed seller-responsible damage case.",
+        "score": 0.586807370185852
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 1. Scope",
+        "text": "This policy applies when customers receive an order ... including incorrect models, colors, sizes, or product types.",
+        "score": 0.585700273513794
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.5826325416564941
+      }
+    ],
+    "answer": "Thanks for reaching out.\n\nBased on the policy information I can access, I can help if the item you want to remove is damaged, missing, or incorrect. In those cases, the support team would verify the issue and the seller may offer a replacement, partial refund, or full refund depending on the situation.\n\nHowever, if you simply no longer want one item from a combined order, the provided policies do not clearly describe a general voluntary return or single-item cancellation process. Also, if the order has already been split and that item has a carrier acceptance scan, it would generally stay in transit and would not be included in a cancellation refund.\n\nSo I cannot confirm yet whether you can cancel or return just that one item. This may require further confirmation from customer support.\n\nCould you clarify:\n- Has the item already shipped or received a tracking scan?\n- Is the item damaged, missing, incorrect, or just unwanted?\n\nPolicy sources used:\n- damaged_item_policy.md > Damaged, Missing, and Incorrect Items Policy > 1. Scope\n- shipping_policy.md > Shipping Policy > 9. Split Shipments\n- cancellation_policy.md > Cancellation Policy > 3. Split Orders",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T33",
+    "query": "I bought this from a third-party seller on your platform. Can I cancel it?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7581942677497864
+      },
+      {
+        "heading": "Marketplace Seller Policy > 4. When the Platform Steps In",
+        "text": "The platform does not issue a marketplace refund ... refund so the customer is not paid twice.",
+        "score": 0.7128064632415771
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7030394077301025
+      },
+      {
+        "heading": "Marketplace Seller Policy > 1. Who Answers",
+        "text": "The platform is not the seller of a ... days\" appears in both places for different reasons.",
+        "score": 0.702966570854187
+      },
+      {
+        "heading": "Refund Policy",
+        "text": "**Policy ID:** REF-001 **Version:** 1.0 **Last Updated:** 2026-10-01 ... the original payment method, not the destination country.",
+        "score": 0.6921508312225342
+      }
+    ],
+    "answer": "Thanks for reaching out. Because you bought from a third-party seller on the marketplace, cancellation is not handled directly by the platform under the general cancellation policy.\n\nYou can request cancellation from the seller under MKT-001. The platform can only void a marketplace order directly if:\n- the seller has not confirmed the order, and\n- the platform can still stop its own payment capture.\n\nIf the order is unshipped and has no carrier acceptance scan, your request to “cancel my order” may be treated as a VOID-PRESCAN request. If payment was already captured, the seller would refund the captured item price and captured outbound shipping, initiated within 2 business days after the void is approved, subject to Refund Policy Section 4 review.\n\nIf the seller does not respond within 5 business days or gives a reply that contradicts policy, you may ask the platform to open DSP-PLATFORM-REFUND. That refund, once approved, would refund the item price and FEE-SVC, but not duties paid directly to customs.\n\nSo cancellation is possible only under certain conditions, not guaranteed. To confirm your options, it would help to know whether the seller has confirmed the order and whether the parcel has already received a carrier acceptance scan.\n\nSources used:\n- cancellation_policy.md — Cancellation Policy > 4. What This Policy Does Not Do\n- cancellation_policy.md — Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- marketplace_seller_policy.md — Marketplace Seller Policy > 4. When the Platform Steps In",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T34",
+    "query": "I ordered something from a marketplace seller, but I changed my mind.",
+    "retrieved_chunks": [
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 5. Incorrect Items",
+        "text": "If customers receive an item that does not ... covers return shipping costs for confirmed incorrect shipments.",
+        "score": 0.7162554860115051
+      },
+      {
+        "heading": "Marketplace Seller Policy > 1. Who Answers",
+        "text": "The platform is not the seller of a ... days\" appears in both places for different reasons.",
+        "score": 0.7034786939620972
+      },
+      {
+        "heading": "Marketplace Seller Policy > 2. Seller Return Window",
+        "text": "- The customer may ask the seller for ... is not issued for an ordinary seller return.",
+        "score": 0.6971938014030457
+      },
+      {
+        "heading": "Marketplace Seller Policy > 6. Damage and the Wrong Item",
+        "text": "Damaged, missing, or incorrect marketplace goods are reported ... It does not invent a longer report window.",
+        "score": 0.6959217190742493
+      },
+      {
+        "heading": "Marketplace Seller Policy > 4. When the Platform Steps In",
+        "text": "The platform does not issue a marketplace refund ... refund so the customer is not paid twice.",
+        "score": 0.6874656081199646
+      }
+    ],
+    "answer": "Thanks for reaching out.\n\nFor a marketplace seller order, if you changed your mind, you may ask the seller for a return within **14 calendar days after the delivery scan**. The item generally must be **unused and complete**, unless the seller’s listing promised a different condition.\n\nThe seller would give you the return instructions. A platform RMA code is not issued for an ordinary seller return.\n\nIf your order has not been delivered yet, the provided policy does not cover cancellation before delivery, so that situation would need further confirmation from customer support. Could you confirm whether the item has already been delivered?\n\nSource: Marketplace Seller Policy > 2. Seller Return Window (marketplace_seller_policy.md)",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T35",
+    "query": "The seller hasn't confirmed my order yet. Can the platform stop it?",
+    "retrieved_chunks": [
+      {
+        "heading": "Marketplace Seller Policy > 4. When the Platform Steps In",
+        "text": "The platform does not issue a marketplace refund ... refund so the customer is not paid twice.",
+        "score": 0.7811112999916077
+      },
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.7374678254127502
+      },
+      {
+        "heading": "Marketplace Seller Policy > 1. Who Answers",
+        "text": "The platform is not the seller of a ... days\" appears in both places for different reasons.",
+        "score": 0.734463095664978
+      },
+      {
+        "heading": "Marketplace Seller Policy > 5. Lost Marketplace Parcels",
+        "text": "A marketplace parcel that may be lost still ... if the platform warehouse had shipped the goods.",
+        "score": 0.7301253080368042
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7194072008132935
+      }
+    ],
+    "answer": "Based on the Cancellation Policy, the platform can void a marketplace order only when:\n\n- the seller has not confirmed the order, and\n- the platform’s own payment capture can still be stopped.\n\nSince you mentioned the seller hasn’t confirmed your order yet, it may be possible for the platform to stop it — but only if the payment capture can still be stopped. I cannot guarantee that from here, because it depends on your order’s current payment status.\n\nIf the platform cannot stop it, the cancellation request would generally need to go to the seller under MKT-001.\n\nTo confirm your specific situation, please check your order status or contact customer support so they can verify whether the platform’s payment capture can still be stopped.\n\nSource:\n- Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T36",
+    "query": "I purchased this through your marketplace, not directly from your store. Who should I contact to cancel?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7326725125312805
+      },
+      {
+        "heading": "Refund Policy",
+        "text": "**Policy ID:** REF-001 **Version:** 1.0 **Last Updated:** 2026-10-01 ... the original payment method, not the destination country.",
+        "score": 0.7159948945045471
+      },
+      {
+        "heading": "Marketplace Seller Policy > 1. Who Answers",
+        "text": "The platform is not the seller of a ... days\" appears in both places for different reasons.",
+        "score": 0.7115472555160522
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.7108944654464722
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.6945457458496094
+      }
+    ],
+    "answer": "Since you purchased through the marketplace, this is treated as a marketplace seller order, not a direct storefront order.\n\nAccording to the relevant policy, cancellation requests for marketplace seller orders go to the seller under MKT-001. The platform itself only voids a marketplace order when the seller has not confirmed it and the platform’s own payment capture can still be stopped.\n\nSo you should contact the marketplace seller directly regarding cancellation, for example through the case inbox provided with your order.\n\n**Sources used:**\n- cancellation_policy.md — Cancellation Policy > 4. What This Policy Does Not Do\n- marketplace_seller_policy.md — Marketplace Seller Policy > 1. Who Answers",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T37",
+    "query": "I don't want the product I bought from an independent seller anymore.",
+    "retrieved_chunks": [
+      {
+        "heading": "Marketplace Seller Policy",
+        "text": "**Policy ID:** MKT-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... the customer's country has a storefront return policy.",
+        "score": 0.6671106219291687
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.6533929705619812
+      },
+      {
+        "heading": "Marketplace Seller Policy > 1. Who Answers",
+        "text": "The platform is not the seller of a ... days\" appears in both places for different reasons.",
+        "score": 0.6453549861907959
+      },
+      {
+        "heading": "Return Policy",
+        "text": "**Policy ID:** RET-001 **Version:** 1.0 **Last Updated:** 2026-10-01 ... Kingdom withdrawal rights are stated in Section 6.",
+        "score": 0.6356056332588196
+      },
+      {
+        "heading": "Marketplace Seller Policy > 4. When the Platform Steps In",
+        "text": "The platform does not issue a marketplace refund ... refund so the customer is not paid twice.",
+        "score": 0.6320690512657166
+      }
+    ],
+    "answer": "Since you bought from an independent seller, this is a **marketplace seller order**. The platform is not the seller of the order, so it cannot cancel or refund it on the first message.\n\nUnder the Marketplace Seller Policy and Cancellation Policy:\n\n- A marketplace seller order is **not canceled by the platform** under the Cancellation Policy.\n- The request goes to the **seller** under MKT-001.\n- The platform can void a marketplace order only when **the seller has not confirmed the order** and the platform’s own payment capture can still be stopped.\n- If that condition is no longer met, cancellation through the platform is not available.\n\nIf you want to request a return or refund from the seller:\n\n- The seller has **5 business days** after a case is opened to reply with a decision.\n- If the seller does not reply or their reply contradicts the policy, you may then ask the platform to open **DSP-PLATFORM-REFUND**.\n- Once approved, that refund covers the item price and **FEE-SVC**. Approval is not guaranteed.\n\nCould you confirm whether the seller has already confirmed or shipped the order, and whether you have received the product? That will help determine whether a cancellation or return request is the correct next step.\n\nSources used:\n- marketplace_seller_policy.md, Section: Marketplace Seller Policy\n- marketplace_seller_policy.md, Section: Marketplace Seller Policy > 1. Who Answers\n- marketplace_seller_policy.md, Section: Marketplace Seller Policy > 4. When the Platform Steps In\n- cancellation_policy.md, Section: Cancellation Policy > 4. What This Policy Does Not Do\n- return_policy.md, Section: Return Policy",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T38",
+    "query": "I don't want my monthly plan to renew. Can you stop the next payment?",
+    "retrieved_chunks": [
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.7530856132507324
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.6966254115104675
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.6942129731178284
+      },
+      {
+        "heading": "Subscription Policy > 3. Annual Plan Refunds",
+        "text": "- Within 60 calendar days: the customer may ... Section 4. This policy only decides the amount.",
+        "score": 0.6721991300582886
+      },
+      {
+        "heading": "Subscription Policy > 4. Failed Renewal Retries SUB-RETRY-3",
+        "text": "If a renewal charge fails, the platform retries ... code are not DMG-CONCEAL-7D and are not PRICE-MATCH-7D.",
+        "score": 0.6622461676597595
+      }
+    ],
+    "answer": "Yes, if your plan is the monthly plan **SUB-MONTHLY-STD**, you can request to stop the next renewal by asking **at least 24 hours before the next renewal timestamp** shown in your account.\n\nImportant points from the policy:\n- If a request arrives within those 24 hours, the upcoming charge cannot be stopped.\n- The current month is not partially refunded; service continues until the end of the already-paid month.\n- A message like “cancel my membership” is valid for this request — you do not need to use the word “terminate.”\n\nIf you are unsure whether your plan code is SUB-MONTHLY-STD, or you need help locating the next renewal timestamp, please confirm the plan details in your account or contact support for further confirmation.\n\nSources:\n- Subscription Policy > 2. Stopping a Monthly Renewal\n- Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T39",
+    "query": "I subscribed to your service last month, but I don't need it anymore.",
+    "retrieved_chunks": [
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.6935599446296692
+      },
+      {
+        "heading": "Subscription Policy > 4. Failed Renewal Retries SUB-RETRY-3",
+        "text": "If a renewal charge fails, the platform retries ... code are not DMG-CONCEAL-7D and are not PRICE-MATCH-7D.",
+        "score": 0.5926657915115356
+      },
+      {
+        "heading": "Subscription Policy > 1. Plan Codes",
+        "text": "Only these plan codes are sold. - SUB-MONTHLY-STD: ... ENT-NET30. No other code receives a subscription refund.",
+        "score": 0.5913039445877075
+      },
+      {
+        "heading": "Subscription Policy > 3. Annual Plan Refunds",
+        "text": "- Within 60 calendar days: the customer may ... Section 4. This policy only decides the amount.",
+        "score": 0.5753247737884521
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.5738315582275391
+      }
+    ],
+    "answer": "Thanks for reaching out. I can help you stop the subscription, but the refund and cancellation steps depend on which plan you purchased.\n\nAccording to the subscription policy, the available recurring plans are:\n\n- **SUB-MONTHLY-STD** — monthly, renewing until stopped\n- **SUB-ANNUAL-ENT** — one year, paid in advance\n\nHere is what the policy says for each:\n\n**If you have SUB-MONTHLY-STD:**\n- You may stop future renewals by requesting this at least 24 hours before your next renewal timestamp.\n- If the request arrives within those 24 hours, the upcoming renewal charge may still run.\n- The current month is not partially refunded. Service continues until the paid month ends.\n\n**If you have SUB-ANNUAL-ENT:**\n- Within 60 calendar days of the annual charge, you may terminate the plan for a full refund.\n- After day 60, a prorated refund may apply, but it can also be zero depending on unused whole months.\n\nTo give you the exact next steps, could you please confirm which plan you have and, if possible, your subscription start date or next renewal date?\n\nSources used:\n- subscription_policy.md > Subscription Policy > 1. Plan Codes\n- subscription_policy.md > Subscription Policy > 2. Stopping a Monthly Renewal\n- subscription_policy.md > Subscription Policy > 3. Annual Plan Refunds\n- cancellation_policy.md > Cancellation Policy",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T40",
+    "query": "Please stop my annual subscription renewal.",
+    "retrieved_chunks": [
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.7239855527877808
+      },
+      {
+        "heading": "Subscription Policy > 1. Plan Codes",
+        "text": "Only these plan codes are sold. - SUB-MONTHLY-STD: ... ENT-NET30. No other code receives a subscription refund.",
+        "score": 0.6427785158157349
+      },
+      {
+        "heading": "Subscription Policy",
+        "text": "**Policy ID:** SUB-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... the plan code, not by the shipping country.",
+        "score": 0.6414235234260559
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.640606701374054
+      },
+      {
+        "heading": "Subscription Policy > 3. Annual Plan Refunds",
+        "text": "- Within 60 calendar days: the customer may ... Section 4. This policy only decides the amount.",
+        "score": 0.6398414969444275
+      }
+    ],
+    "answer": "I can help with stopping your annual subscription renewal.\n\nBased on the Subscription Policy, the annual plan is **SUB-ANNUAL-ENT**. Under the policy:\n\n- **Within 60 calendar days** of the annual charge, you may terminate the plan for a **full refund** of that annual charge.\n- **After day 60**, you may still terminate future access, but any refund would be **prorated** using this formula:  \n  `annual fee × (unused whole months / 12) − (annual fee / 12)`  \n  If the result is zero or negative, the refund is zero.\n\nThe Cancellation Policy also confirms that subscription renewals are handled under the Subscription Policy, not the general cancellation policy.\n\nTo give you more specific guidance, could you please confirm:\n\n1. The plan code on your account  \n2. The date of the annual charge or renewal\n\nSources:\n- subscription_policy.md > Subscription Policy > 1. Plan Codes\n- subscription_policy.md > Subscription Policy > 3. Annual Plan Refunds\n- cancellation_policy.md > Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T41",
+    "query": "I want to cancel the recurring payment, not a product order.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7512066960334778
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.7440582513809204
+      },
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.7106606960296631
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.7065145373344421
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6968249082565308
+      }
+    ],
+    "answer": "Because you want to cancel a recurring payment, this is handled under the **Subscription Policy**, not the one-time order **Cancellation Policy**.\n\nFor a monthly renewal plan code **SUB-MONTHLY-STD**, you may stop the renewal by asking at least **24 hours before the next renewal timestamp** shown in your account.\n\nImportant conditions:\n- If the request arrives within those 24 hours, it does **not** stop the charge that is about to run.\n- The current month is **not partially refunded**; service continues until the paid month ends.\n- A message such as “cancel my membership” is valid; you do not need to use the word “terminate.”\n- The code **VOID-PRESCAN** does **not** apply to recurring payments; that is for unshipped one-time orders only.\n\nIf your recurring plan is not **SUB-MONTHLY-STD**, please confirm the plan code shown in your account so we can verify the correct handling.\n\nSources:\n- cancellation_policy.md — Cancellation Policy\n- cancellation_policy.md — Cancellation Policy > 4. What This Policy Does Not Do\n- subscription_policy.md — Subscription Policy > 2. Stopping a Monthly Renewal",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T42",
+    "query": "My subscription is about to renew, and I don't want to pay for another period.",
+    "retrieved_chunks": [
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.7666779160499573
+      },
+      {
+        "heading": "Subscription Policy > 4. Failed Renewal Retries SUB-RETRY-3",
+        "text": "If a renewal charge fails, the platform retries ... code are not DMG-CONCEAL-7D and are not PRICE-MATCH-7D.",
+        "score": 0.6694775819778442
+      },
+      {
+        "heading": "Subscription Policy > 1. Plan Codes",
+        "text": "Only these plan codes are sold. - SUB-MONTHLY-STD: ... ENT-NET30. No other code receives a subscription refund.",
+        "score": 0.6671255230903625
+      },
+      {
+        "heading": "Subscription Policy",
+        "text": "**Policy ID:** SUB-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... the plan code, not by the shipping country.",
+        "score": 0.6663382053375244
+      },
+      {
+        "heading": "Subscription Policy > 3. Annual Plan Refunds",
+        "text": "- Within 60 calendar days: the customer may ... Section 4. This policy only decides the amount.",
+        "score": 0.6650522947311401
+      }
+    ],
+    "answer": "To avoid being charged for another period, please submit a cancellation request at least **24 hours before the renewal timestamp shown in your account**.\n\nUnder the Subscription Policy:\n\n- A request received within the final 24 hours **does not stop the charge that is about to run**.\n- For the monthly plan **SUB-MONTHLY-STD**, the current month is not partially refunded. Service continues until the end of the already-paid month.\n- A message saying **“cancel my membership”** is valid. You do not need to use the word “terminate.”\n\nIf you are already inside the 24-hour window, the policy states that the upcoming renewal charge would not be stopped.\n\nIf your plan is the annual plan **SUB-ANNUAL-ENT**, the refund and termination terms are different. Please confirm your plan type if you need more specific guidance.\n\nSources:\n- subscription_policy.md, Section “Subscription Policy > 2. Stopping a Monthly Renewal”\n- subscription_policy.md, Section “Subscription Policy > 1. Plan Codes”\n- subscription_policy.md, Section “Subscription Policy > 3. Annual Plan Refunds”",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T43",
+    "query": "I bought a cup directly from your online store a few hours ago. Can I stop the order?",
+    "retrieved_chunks": [
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.6916669011116028
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6902750730514526
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.6857953667640686
+      },
+      {
+        "heading": "Price Adjustment Policy > 4. Request Contents",
+        "text": "The customer provides the order number, the SKU, ... if a queue would have reviewed it quickly.",
+        "score": 0.6818888187408447
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.681790828704834
+      }
+    ],
+    "answer": "Yes, you can request to stop the order, provided it has not yet been handed to the carrier and no carrier acceptance scan exists.\n\nUnder the Cancellation Policy, a message like “cancel my order” is treated as a void request for an unshipped one-time order. If the parcel has not been scanned by the carrier:\n\n- If payment has not been captured, the void stops the capture.\n- If payment has already been captured, the seller refunds the captured item price and outbound shipping. The refund is initiated within 2 business days after the void is approved.\n\nIf the order is a marketplace seller order, cancellation may need to go to the seller under a separate process.\n\nTo check whether your order is still within the cancellation window, please provide your order number.\n\nSources used:\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- Cancellation Policy > 4. What This Policy Does Not Do",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T44",
+    "query": "This is a regular one-time purchase, not a subscription. I want to cancel it.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.7390633225440979
+      },
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.7371882796287537
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7346670627593994
+      },
+      {
+        "heading": "Subscription Policy",
+        "text": "**Policy ID:** SUB-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... the plan code, not by the shipping country.",
+        "score": 0.7162783741950989
+      },
+      {
+        "heading": "Subscription Policy > 3. Annual Plan Refunds",
+        "text": "- Within 60 calendar days: the customer may ... Section 4. This policy only decides the amount.",
+        "score": 0.6732803583145142
+      }
+    ],
+    "answer": "Thanks for clarifying that this is a regular one-time purchase.\n\nFor a one-time storefront order, the Cancellation Policy applies rather than the Subscription Policy. Under that policy, a one-time order may be canceled only if it has not yet been accepted by the carrier. The cutoff is the first carrier acceptance scan.\n\nIf the order has already been accepted/scanned by the carrier, the Cancellation Policy does not support canceling it. Also, if this is a marketplace seller order, it may need to be handled with the seller, unless the seller has not confirmed it and the platform can still stop the payment capture.\n\nCould you confirm whether the order has already been accepted or scanned by the carrier?\n\nSources:\n- cancellation_policy.md — Cancellation Policy\n- cancellation_policy.md — Cancellation Policy > 4. What This Policy Does Not Do\n- subscription_policy.md — Subscription Policy",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T45",
+    "query": "I want to cancel my order, but the warehouse hasn't shipped it yet.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7458958029747009
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.7135473489761353
+      },
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.7126049399375916
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "After the first carrier acceptance scan, VOID-PRESCAN is ... order is not voided because tracking is slow.",
+        "score": 0.6789405345916748
+      },
+      {
+        "heading": "Marketplace Seller Policy > 5. Lost Marketplace Parcels",
+        "text": "A marketplace parcel that may be lost still ... if the platform warehouse had shipped the goods.",
+        "score": 0.6739989519119263
+      }
+    ],
+    "answer": "You can request cancellation as long as the warehouse has not yet handed the parcel to the carrier and no carrier acceptance scan exists. Your message “cancel my order” is treated as a VOID-PRESCAN request when there is no scan yet.\n\nIf your payment has not been captured, the cancellation will stop the capture, and no refund is needed because no funds were taken. If payment has already been captured, the seller will refund the item price and the outbound shipping under Refund Policy Section 3, and the seller initiates that refund within 2 business days after the void is approved. The refund still follows the normal review process.\n\nCancellation is only possible before the first carrier acceptance scan. If the parcel is scanned by the carrier before the cancellation is completed, the void will be refused, and you would need to wait for delivery and use the Return Policy if applicable.\n\nSources:\n- cancellation_policy.md — Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T46",
+    "query": "My order is still waiting at the warehouse. Can I stop it?",
+    "retrieved_chunks": [
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.701253354549408
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7000100612640381
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.6981477737426758
+      },
+      {
+        "heading": "Cancellation Policy > 2. Operations Hold CAN-HOLD-24",
+        "text": "During a stated promotional event, the warehouse may ... EX-4021, and it is not chargeback code CB-HOLD.",
+        "score": 0.6817586421966553
+      },
+      {
+        "heading": "Return Policy > 10. Decision Order",
+        "text": "Use this order. Do not stop at the ... Section 8 before any return parcel is sent.",
+        "score": 0.6601764559745789
+      }
+    ],
+    "answer": "Yes, you may be able to stop it if the order is still truly unshipped. According to the cancellation policy, you can request a cancellation/void before the warehouse has handed the parcel to the carrier and before a carrier acceptance scan exists.\n\nIf those conditions are met:\n\n- If payment has not been captured yet: the void stops the capture, so no refund is issued because no funds were taken.\n- If payment has already been captured: the seller refunds the captured item price and the captured outbound shipping, and initiates that refund within 2 business days after the void is approved.\n\nHowever, if the carrier has already accepted the parcel, this cancellation option would no longer apply. I recommend checking whether your tracking shows a carrier acceptance scan. If you are unsure, please contact customer support for confirmation on your specific order.\n\nSources used:\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T47",
+    "query": "The tracking page hasn't updated. Can I still cancel?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.6998504400253296
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.6969121694564819
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6961978077888489
+      },
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.6957308650016785
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "After the first carrier acceptance scan, VOID-PRESCAN is ... order is not voided because tracking is slow.",
+        "score": 0.6919453740119934
+      }
+    ],
+    "answer": "Whether you can still cancel depends on whether the carrier has already accepted the package, not on whether the tracking page has updated.\n\n- If there is **no carrier acceptance scan yet**, you may still request cancellation.\n- If the carrier has already performed its **first acceptance scan**, cancellation would be refused. Slow or missing tracking updates alone are not enough to cancel a shipped order. In that case, you would need to wait for delivery and then use the Return Policy if it still applies.\n\nCould you check whether the tracking shows only a label/pre-shipment status, or whether it shows an actual carrier acceptance scan? If you provide your order number, I can help you verify the current status.\n\nSources:\n- cancellation_policy.md, Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md, Cancellation Policy > 4. What This Policy Does Not Do\n- shipping_policy.md, Shipping Policy > 4. Delayed Shipments",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T48",
+    "query": "My package hasn't been handed over to the delivery company yet.",
+    "retrieved_chunks": [
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.7197906970977783
+      },
+      {
+        "heading": "Shipping Policy > 3. Tracking Information",
+        "text": "- Customers can use the tracking number provided ... customers may contact the support team for assistance.",
+        "score": 0.7086690664291382
+      },
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.6984571218490601
+      },
+      {
+        "heading": "Shipping Policy > 1. Order Processing and Shipment",
+        "text": "- Orders are normally processed within 1–3 business ... promotional events, or periods of high order volume.",
+        "score": 0.6746405363082886
+      },
+      {
+        "heading": "Shipping Policy > 2. Estimated Delivery Time",
+        "text": "Estimated delivery times depend on the destination country, ... and other unexpected circumstances may cause additional delays.",
+        "score": 0.6706302165985107
+      }
+    ],
+    "answer": "Thank you for reaching out.\n\nBased on our shipping policy, orders are normally processed within **1–3 business days after payment confirmation**. An order is not considered shipped until the seller hands the package to the shipping carrier. After dispatch, you should receive a shipping confirmation and tracking number. Additional processing time may be required during holidays, promotions, or periods of high order volume.\n\nIf your order has already passed the normal 1–3 business day processing window, or if you have a tracking number that has not been updated for more than **5 consecutive business days**, please provide your order number and any available tracking number so we can look into this further.\n\nFor delayed shipments, our support team can investigate the shipment status and provide an update within **3 business days** after receiving the inquiry.\n\nCould you confirm when your payment was confirmed and whether you have received a tracking number?\n\n**Sources:**\n- Shipping Policy > 1. Order Processing and Shipment\n- Shipping Policy > 3. Tracking Information\n- Shipping Policy > 4. Delayed Shipments",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T49",
+    "query": "The shipping label has been created, but the carrier hasn't received the parcel.",
+    "retrieved_chunks": [
+      {
+        "heading": "Shipping Policy > 3. Tracking Information",
+        "text": "- Customers can use the tracking number provided ... customers may contact the support team for assistance.",
+        "score": 0.7008683681488037
+      },
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.6947605013847351
+      },
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.6912198066711426
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 2. Reporting Requirements",
+        "text": "Customers should report damaged, missing, or incorrect items ... contents, and shipment records before determining the outcome.",
+        "score": 0.6742550134658813
+      },
+      {
+        "heading": "Shipping Policy > 1. Order Processing and Shipment",
+        "text": "- Orders are normally processed within 1–3 business ... promotional events, or periods of high order volume.",
+        "score": 0.6698476076126099
+      }
+    ],
+    "answer": "Thanks for reaching out.\n\nBased on the Shipping Policy, an order is not considered shipped until the seller hands the package to the carrier. If the shipping label has been created but the carrier has not received the parcel yet, the package may still be in the processing or handoff stage.\n\nOrders are normally processed within 1–3 business days after payment confirmation, and this may be longer during holidays, promotions, or high-volume periods. Tracking information may also take up to 48 hours after dispatch to become available.\n\nIf tracking information has not been updated for more than 5 consecutive business days, you may contact the support team for assistance.\n\nIf you would like me to look into this specific order, please provide your order number and tracking number.\n\nSources:\n- shipping_policy.md — Shipping Policy > 1. Order Processing and Shipment\n- shipping_policy.md — Shipping Policy > 3. Tracking Information",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T50",
+    "query": "The parcel is already with the carrier. Can I still cancel it?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7155234813690186
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7017474174499512
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.6869423389434814
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "After the first carrier acceptance scan, VOID-PRESCAN is ... order is not voided because tracking is slow.",
+        "score": 0.6849549412727356
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.6842346787452698
+      }
+    ],
+    "answer": "If the parcel is already with the carrier and has a carrier acceptance scan, it can no longer be cancelled under the Cancellation Policy. The cutoff is the first carrier acceptance scan. After that, the cancellation request is refused, and you would need to wait for delivery and then use the Return Policy if it applies.\n\nIf your tracking does not yet show an acceptance scan, cancellation may still be possible, so please check the tracking status.\n\nSources:\n- cancellation_policy.md — Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md — Cancellation Policy",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T51",
+    "query": "Tracking hasn't moved for two days. Does that mean the order hasn't shipped?",
+    "retrieved_chunks": [
+      {
+        "heading": "Shipping Policy > 3. Tracking Information",
+        "text": "- Customers can use the tracking number provided ... customers may contact the support team for assistance.",
+        "score": 0.7617490291595459
+      },
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.754601240158081
+      },
+      {
+        "heading": "Shipping Policy > 1. Order Processing and Shipment",
+        "text": "- Orders are normally processed within 1–3 business ... promotional events, or periods of high order volume.",
+        "score": 0.7510484457015991
+      },
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.7365792989730835
+      },
+      {
+        "heading": "Shipping Policy > 2. Estimated Delivery Time",
+        "text": "Estimated delivery times depend on the destination country, ... and other unexpected circumstances may cause additional delays.",
+        "score": 0.7105515599250793
+      }
+    ],
+    "answer": "No, not necessarily. According to the Shipping Policy, tracking information may take up to 48 hours after dispatch to become available, and tracking updates may also be delayed when packages are transferred between carriers or pass through customs. So a tracking status that hasn’t moved for two days does not automatically mean the order hasn’t shipped.\n\nIf tracking information has not been updated for more than 5 consecutive business days, you may contact the support team for assistance.\n\nSources:\n- Shipping Policy > 3. Tracking Information\n- Shipping Policy > 1. Order Processing and Shipment",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T52",
+    "query": "The carrier has already scanned my package, but I don't want it anymore.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "After the first carrier acceptance scan, VOID-PRESCAN is ... order is not voided because tracking is slow.",
+        "score": 0.6762255430221558
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6699768900871277
+      },
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.6537630558013916
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.6453341245651245
+      },
+      {
+        "heading": "Subscription Policy > 5. Goods Shipped because of a Plan",
+        "text": "Some plans include a physical welcome unit. - ... unless the warranty policy's own conditions are met.",
+        "score": 0.6293514966964722
+      }
+    ],
+    "answer": "I’m sorry, but because the carrier has already scanned your package, the order can no longer be cancelled or voided under the Cancellation Policy. You will need to wait for delivery and then use the Return Policy if it still applies to your order.\n\nSince the Return Policy details are not included in the documents provided, I cannot confirm your return eligibility here.\n\nSources:\n- cancellation_policy.md, Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T53",
+    "query": "I requested cancellation before the first carrier scan. Is that still valid?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "After the first carrier acceptance scan, VOID-PRESCAN is ... order is not voided because tracking is slow.",
+        "score": 0.8018040657043457
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7764337658882141
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.7730355262756348
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7200712561607361
+      },
+      {
+        "heading": "Subscription Policy > 2. Stopping a Monthly Renewal",
+        "text": "The customer may stop SUB-MONTHLY-STD by asking at ... That code belongs to an unshipped one-time order.",
+        "score": 0.6929024457931519
+      }
+    ],
+    "answer": "Based on the Cancellation Policy, your cancellation request is treated as **VOID-PRESCAN** if it was made before the first carrier acceptance scan.\n\nIt remains valid only if, when the void is reviewed:\n\n- the warehouse has not yet handed the parcel to the carrier, and  \n- no carrier acceptance scan exists.\n\nIf those conditions are still true, then yes, the cancellation is valid. If a carrier acceptance scan has already occurred, the pre-scan cancellation would be refused, and the order would need to follow the Return Policy after delivery.\n\nIf the void is approved:\n\n- If payment was not captured, the void stops the capture and no refund is issued.\n- If payment was captured and there is no acceptance scan, the seller refunds the item price and the captured outbound shipping, initiating the refund within 2 business days after the void is approved.\n\nPlease check whether your tracking currently shows a carrier acceptance scan. If it does, the cancellation would no longer be valid as a pre-scan void.\n\n**Policy sources used:**\n\n- `cancellation_policy.md` — “Cancellation Policy”  \n- `cancellation_policy.md` — “Cancellation Policy > 1. Void before the Carrier Acceptance Scan”",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T54",
+    "query": "My order says preparing for shipment. Can I stop it before dispatch?",
+    "retrieved_chunks": [
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.7257969379425049
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.725674569606781
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "After the first carrier acceptance scan, VOID-PRESCAN is ... order is not voided because tracking is slow.",
+        "score": 0.7076255083084106
+      },
+      {
+        "heading": "Shipping Policy > 3. Tracking Information",
+        "text": "- Customers can use the tracking number provided ... customers may contact the support team for assistance.",
+        "score": 0.6959179043769836
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.6916481256484985
+      }
+    ],
+    "answer": "Based on the Cancellation Policy, you may be able to stop your order before dispatch by requesting a cancellation/void. This is allowed only while the warehouse has not yet handed the parcel to the carrier and no carrier acceptance scan exists.\n\nA message such as “cancel my order” is treated as this request.\n\nIf no carrier acceptance scan exists:\n- If payment has not been captured, the void stops the capture.\n- If payment has already been captured, the seller refunds the captured item price and captured outbound shipping, and initiates the refund within 2 business days after the void is approved.\n\nHowever, once the first carrier acceptance scan exists, the void request will be refused. In that case, you would need to wait for delivery and use the Return Policy if it applies.\n\nI recommend requesting cancellation as soon as possible, since I cannot see whether a carrier acceptance scan already exists on your order.\n\nSource: Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T55",
+    "query": "If I cancel my order before shipping, will I get my delivery fee back?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7716843485832214
+      },
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7565163373947144
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.753704309463501
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "After the first carrier acceptance scan, VOID-PRESCAN is ... order is not voided because tracking is slow.",
+        "score": 0.7391030788421631
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 10. Who Pays after the Cause Is Confirmed",
+        "text": "Do not pick a remedy from this section ... report under Section 2 for that replacement only.",
+        "score": 0.7233632802963257
+      }
+    ],
+    "answer": "Yes, in the situation you described, you can get your delivery fee back if your cancellation qualifies as a void before the carrier acceptance scan.\n\nAccording to the cancellation policy:\n- If payment has already been captured and the parcel has no carrier acceptance scan, the seller refunds the captured item price and the captured outbound shipping.\n- If payment has not been captured yet, the void stops the capture, so no refund is issued because no funds were taken.\n\nHowever, if the parcel already has a carrier acceptance scan, the pre-scan cancellation/void is refused, and you would need to follow the return policy after delivery.\n\nThe refund is initiated within 2 business days after the void is approved and remains subject to review.\n\nSources:\n- cancellation_policy.md, Section: Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T56",
+    "query": "I already paid for shipping. Will that money be refunded too?",
+    "retrieved_chunks": [
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7866860032081604
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 10. Who Pays after the Cause Is Confirmed",
+        "text": "Do not pick a remedy from this section ... report under Section 2 for that replacement only.",
+        "score": 0.7387365698814392
+      },
+      {
+        "heading": "Refund Policy > 1. Refund Eligibility",
+        "text": "Customers may receive a refund under the following ... subject to the applicable return and after-sales policies.",
+        "score": 0.7220911979675293
+      },
+      {
+        "heading": "Warranty Policy > 5. Shipping Costs after a Decision",
+        "text": "- If the support team approves claim code ... This policy does not itself move the money.",
+        "score": 0.7220079898834229
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.7177212834358215
+      }
+    ],
+    "answer": "Whether the shipping you paid will be refunded depends on the reason for the refund or return.\n\nAccording to the Refund Policy:\n\n- **Original shipping fees are refundable** when the seller is responsible for the issue, such as a defective product or an incorrect shipment.\n- **Original shipping fees are generally non-refundable** when the return is because you changed your mind.\n\nAny refund amount, including shipping, must be confirmed before the refund is processed.\n\nIf you can tell me the reason for your refund or return request, I can help clarify whether the shipping amount would be eligible in your case.\n\n**Sources:**\n- refund_policy.md — Refund Policy > 2. Refund Amount\n- refund_policy.md — Refund Policy > 1. Refund Eligibility",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T57",
+    "query": "If the order is cancelled before the carrier receives it, do you return the full amount?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7786639928817749
+      },
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7562255263328552
+      },
+      {
+        "heading": "Refund Policy > 1. Refund Eligibility",
+        "text": "Customers may receive a refund under the following ... subject to the applicable return and after-sales policies.",
+        "score": 0.752371072769165
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7494130730628967
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 10. Who Pays after the Cause Is Confirmed",
+        "text": "Do not pick a remedy from this section ... report under Section 2 for that replacement only.",
+        "score": 0.7484626173973083
+      }
+    ],
+    "answer": "If the order is cancelled before the carrier receives it and the cancellation is approved, the outcome depends on whether payment was already captured:\n\n- If payment has already been captured, the seller refunds the captured item price and the captured outbound shipping. The refund is initiated within 2 business days after the void is approved.\n- If payment has not been captured yet, the cancellation stops the capture. No refund is issued because no funds were taken.\n\nSo, if you already paid, the documented refund covers the item price and outbound shipping for the cancelled parcel, subject to approval. If the order is split, only units without a carrier acceptance scan are included.\n\nSources:\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- Cancellation Policy > 3. Split Orders\n- Refund Policy > 1. Refund Eligibility",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T58",
+    "query": "Will I get both the product price and the shipping charge back?",
+    "retrieved_chunks": [
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7247077822685242
+      },
+      {
+        "heading": "Return Policy > 3. Return Shipping Costs",
+        "text": "- If the product is defective or incorrectly ... customer is responsible for the return shipping cost.",
+        "score": 0.7079066634178162
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.7062913179397583
+      },
+      {
+        "heading": "Price Adjustment Policy > 1. Code PRICE-MATCH-7D",
+        "text": "PRICE-MATCH-7D is a one-time price difference. It is ... and is sent under Refund Policy Section 3.",
+        "score": 0.6913224458694458
+      },
+      {
+        "heading": "Warranty Policy > 5. Shipping Costs after a Decision",
+        "text": "- If the support team approves claim code ... This policy does not itself move the money.",
+        "score": 0.6912791728973389
+      }
+    ],
+    "answer": "Whether you receive both the product price and the shipping charge back depends on the reason for the refund or return.\n\n- If the seller is responsible, such as a defective product or an incorrect shipment, the original shipping fees may be refundable, and the seller covers the return shipping cost.\n- If this is a change-of-mind return, the original shipping fees are generally non-refundable, and you would be responsible for the return shipping cost.\n- The product price refund may also be affected by any applicable restocking fee, depending on the item and situation.\n\nSo I can’t give a definite yes/no without knowing the reason and whether the refund is approved. Could you confirm whether this is for a defective/incorrect item, a change-of-mind return, a price adjustment, or a warranty claim?\n\nSources used:\n- refund_policy.md > Refund Policy > 2. Refund Amount\n- return_policy.md > Return Policy > 3. Return Shipping Costs\n- refund_policy.md > Refund Policy > 7. Restocking Fees\n- price_adjustment_policy.md > Price Adjustment Policy > 1. Code PRICE-MATCH-7D",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T59",
+    "query": "I don't want to lose the delivery fee if I cancel my order.",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.722435712814331
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7033767700195312
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.6958437561988831
+      },
+      {
+        "heading": "Cancellation Policy",
+        "text": "**Policy ID:** CAN-001 **Version:** 1.0 **Last Updated:** 2026-12-01 ... carrier acceptance scan, not the customer's local midnight.",
+        "score": 0.6952197551727295
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.6949874758720398
+      }
+    ],
+    "answer": "Whether your delivery fee is refunded depends on whether the carrier has accepted the parcel yet.\n\nUnder the Cancellation Policy, if you cancel before the carrier acceptance scan exists and the payment was already captured, the seller refunds the captured item price **and the captured outbound shipping/delivery fee**. If the payment has not been captured yet, the cancellation stops the capture, so no refund is needed because no funds were taken.\n\nHowever, if the carrier has already scanned and accepted the parcel, that parcel is considered in transit, and the delivery fee for that parcel is not refunded through cancellation.\n\nSo to avoid losing the delivery fee, you should request cancellation before the carrier acceptance scan occurs. If you’re not sure whether your order already has a carrier acceptance scan, please check your tracking status or let me know the order status.\n\nSources used:\n- cancellation_policy.md > Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md > Cancellation Policy > 3. Split Orders",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T60",
+    "query": "Does the cancellation refund include postage?",
+    "retrieved_chunks": [
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7254310846328735
+      },
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7248468399047852
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7178200483322144
+      },
+      {
+        "heading": "Refund Policy > 1. Refund Eligibility",
+        "text": "Customers may receive a refund under the following ... subject to the applicable return and after-sales policies.",
+        "score": 0.7158589959144592
+      },
+      {
+        "heading": "Cancellation Policy > 4. What This Policy Does Not Do",
+        "text": "- It does not shorten or extend a ... not issue a price difference. That is PRICE-MATCH-7D.",
+        "score": 0.7141671180725098
+      }
+    ],
+    "answer": "Yes, in the cancellation situations covered by the policy, the refund can include postage/shipping:\n\n- If your order is cancelled before the carrier acceptance scan and payment was already captured, the refund includes the captured item price **and the captured outbound shipping**.\n- If your order is split, the refund covers only the terminated units and the outbound shipping charged for those terminated units. It does **not** refund shipping for any parcel that is already in transit.\n- If payment has not been captured, no refund is issued because no funds were taken.\n\nSo, whether postage is included depends on whether the cancellation is approved as a void before carrier acceptance and whether the outbound shipping was captured.\n\nSources:\n- cancellation_policy.md > Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- cancellation_policy.md > Cancellation Policy > 3. Split Orders\n- refund_policy.md > Refund Policy > 2. Refund Amount",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T61",
+    "query": "I paid for express delivery. Will that charge also be returned?",
+    "retrieved_chunks": [
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 10. Who Pays after the Cause Is Confirmed",
+        "text": "Do not pick a remedy from this section ... report under Section 2 for that replacement only.",
+        "score": 0.6998674869537354
+      },
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.6942716240882874
+      },
+      {
+        "heading": "Price Adjustment Policy > 1. Code PRICE-MATCH-7D",
+        "text": "PRICE-MATCH-7D is a one-time price difference. It is ... and is sent under Refund Policy Section 3.",
+        "score": 0.681107223033905
+      },
+      {
+        "heading": "Warranty Policy > 5. Shipping Costs after a Decision",
+        "text": "- If the support team approves claim code ... This policy does not itself move the money.",
+        "score": 0.6778151988983154
+      },
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.6768583059310913
+      }
+    ],
+    "answer": "Whether the express delivery charge is refunded depends on the reason for your refund or return and whether it is approved.\n\nUnder the Refund Policy, original shipping fees are refundable when the seller is responsible for the issue, such as a defective product or an incorrect shipment. However, original shipping fees are generally non-refundable when the return is due to a change of mind.\n\nIn addition, if this is a price adjustment under Price Match, the adjustment does not refund outbound shipping.\n\nSo if your case is approved because the seller is responsible for the issue, the express delivery charge may be refunded as part of the original shipping fees. If it is a change-of-mind return or a price adjustment, it would generally not be refunded.\n\nCould you let me know the reason for your refund or return request? That will help confirm how the express delivery charge would be handled.\n\nSources:\n- refund_policy.md, Refund Policy > 2. Refund Amount\n- price_adjustment_policy.md, Price Adjustment Policy > 1. Code PRICE-MATCH-7D",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T62",
+    "query": "If my cancellation is approved, will you refund everything I paid?",
+    "retrieved_chunks": [
+      {
+        "heading": "Refund Policy > 1. Refund Eligibility",
+        "text": "Customers may receive a refund under the following ... subject to the applicable return and after-sales policies.",
+        "score": 0.735956609249115
+      },
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7175620794296265
+      },
+      {
+        "heading": "Refund Policy > 6. Refund Status",
+        "text": "A refund request may have one of the ... their order number to check the refund status.",
+        "score": 0.7118874788284302
+      },
+      {
+        "heading": "Refund Policy > 4. Refund Processing Time",
+        "text": "- Refund requests are reviewed within 3 business ... 10 business days after the refund was issued.",
+        "score": 0.7080449461936951
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7047170400619507
+      }
+    ],
+    "answer": "Whether you receive “everything you paid” depends on the specific circumstances of your cancellation.\n\nIf your cancellation is approved and the order is cancelled before shipment, you may be eligible for a full refund of the amount paid for the eligible product(s). However:\n\n- Original shipping fees are generally only refundable when the seller is responsible for the issue, such as a defective or incorrect shipment.\n- If the cancellation is treated as a change of mind, original shipping fees are generally non-refundable.\n- If your order has been split into multiple parcels, the refund covers only the terminated units and the outbound shipping charged for those units. It does not refund shipping for a parcel that is already in transit.\n\nThe exact refund amount must be confirmed before the refund is processed, so I cannot guarantee that every charge will be refunded.\n\nIf you’d like a specific check for your order, please provide your order number.\n\nSources:\n- refund_policy.md, Refund Policy > 1. Refund Eligibility\n- refund_policy.md, Refund Policy > 2. Refund Amount\n- cancellation_policy.md, Cancellation Policy > 3. Split Orders",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T63",
+    "query": "My order was split into two packages. One has shipped, but the other hasn't. Will I get the shipping fee for both packages back?",
+    "retrieved_chunks": [
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.7396647930145264
+      },
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.707366406917572
+      },
+      {
+        "heading": "Return Policy > 3. Return Shipping Costs",
+        "text": "- If the product is defective or incorrectly ... customer is responsible for the return shipping cost.",
+        "score": 0.7062827348709106
+      },
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.7027603983879089
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.6920456886291504
+      }
+    ],
+    "answer": "Based on the provided policy documents, I cannot confirm that you will get the shipping fee back for both packages.\n\nA split shipment alone is not listed as a seller-responsible issue. Under the Refund Policy, original shipping fees are refundable when the seller is responsible for the issue, such as defective products or incorrect shipments. They are generally non-refundable for change-of-mind returns.\n\nFor the package that has already shipped, there is no policy in the retrieved documents saying the shipping fee would be refunded simply because the order was split.\n\nFor the package that has not shipped yet, the Shipping Policy says a refund for units that have not received a carrier acceptance scan follows Cancellation Policy CAN-001. That policy was not included in the retrieved documents, so whether that package’s shipping fee would be refunded requires further confirmation from customer support.\n\nSources used:\n- shipping_policy.md — Shipping Policy > 9. Split Shipments\n- refund_policy.md — Refund Policy > 2. Refund Amount",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T64",
+    "query": "If I cancel only one package, do I get the delivery charge for that package refunded?",
+    "retrieved_chunks": [
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7324142456054688
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7295918464660645
+      },
+      {
+        "heading": "Refund Policy > 1. Refund Eligibility",
+        "text": "Customers may receive a refund under the following ... subject to the applicable return and after-sales policies.",
+        "score": 0.7207232117652893
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.7194435000419617
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7072172164916992
+      }
+    ],
+    "answer": "Whether the delivery charge for that one package is refunded depends on whether that package has a carrier acceptance scan yet.\n\n- If the package you cancel has **no carrier acceptance scan**, the refund covers the terminated units and the outbound shipping charged for those units. So the delivery charge for that canceled package would be refunded, assuming payment was already captured.\n- If the package **already has an acceptance scan**, it stays in transit and is not included in the void refund, so the delivery charge for that package would **not** be refunded.\n\nYou would need to check whether the package you want to cancel has an acceptance scan to know which rule applies.\n\nSources:\n- cancellation_policy.md > Cancellation Policy > 3. Split Orders\n- cancellation_policy.md > Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- shipping_policy.md > Shipping Policy > 9. Split Shipments",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T65",
+    "query": "One parcel is already in transit, but the other hasn't been accepted by the carrier. What happens to the shipping fees?",
+    "retrieved_chunks": [
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.7332278490066528
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7055656313896179
+      },
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7000946998596191
+      },
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.6997883319854736
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.6984236240386963
+      }
+    ],
+    "answer": "For a split shipment, each parcel is judged by its own carrier acceptance scan.\n\n- The parcel that is already in transit has an acceptance scan. Its outbound shipping would **not** be refunded as part of a cancellation.\n- The parcel that has **not** been accepted by the carrier may be eligible to be terminated/voided before the acceptance scan. If approved:\n  - If payment was already captured, the refund would cover the item price and the outbound shipping charged for **those terminated units only**.\n  - If payment was not captured, the void stops the capture, and no refund is issued because no funds were taken.\n\nThe exact refund amount still needs to be confirmed before processing, so I cannot guarantee a specific shipping refund without confirmation.\n\nIf you have not requested cancellation of the unaccepted parcel, these cancellation-based refund rules would not apply.\n\n**Sources:**\n- Shipping Policy > 9. Split Shipments\n- Cancellation Policy > 3. Split Orders\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- Refund Policy > 2. Refund Amount",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T66",
+    "query": "I only want to cancel the package that hasn't shipped. Will the shipping cost for the other package be refunded too?",
+    "retrieved_chunks": [
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7525984048843384
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7404671907424927
+      },
+      {
+        "heading": "Cancellation Policy > 3. Split Orders",
+        "text": "If an order is split, each parcel is ... for a parcel that is already in transit.",
+        "score": 0.7357948422431946
+      },
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.7356836795806885
+      },
+      {
+        "heading": "Shipping Policy > 9. Split Shipments",
+        "text": "One order may leave the warehouse as more ... acceptance scan are not cancelled under that policy.",
+        "score": 0.7335379123687744
+      }
+    ],
+    "answer": "Based on the cancellation policy for split orders, no — the shipping cost for the other package would not be refunded when you cancel only the package that has not shipped.\n\nThe refund covers only the terminated/cancelled units and the outbound shipping charged for those units. It does not refund shipping for a parcel that is already in transit or was not cancelled.\n\nIf you believe the other package also has not received a carrier acceptance scan, that would need to be reviewed separately.\n\nSources:\n- Cancellation Policy > 3. Split Orders\n- Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T67",
+    "query": "Can I get the shipping fee back for the cancelled items but not the package already on its way?",
+    "retrieved_chunks": [
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.7378631234169006
+      },
+      {
+        "heading": "Refund Policy > 7. Restocking Fees",
+        "text": "A restocking fee is deducted from the item ... resulting amount before the request moves to Approved.",
+        "score": 0.7294744253158569
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.7282361388206482
+      },
+      {
+        "heading": "Shipping Policy > 4. Delayed Shipments",
+        "text": "If a package exceeds the estimated delivery window: ... be handled according to the applicable refund policy.",
+        "score": 0.7242425680160522
+      },
+      {
+        "heading": "Shipping Policy > 5. Lost Packages",
+        "text": "A package may be treated as potentially lost ... and approval. Refund processing follows the Refund Policy.",
+        "score": 0.7084318399429321
+      }
+    ],
+    "answer": "Based on the provided policy information, whether you can get the shipping fee back depends mainly on whether the cancellation happened before the carrier accepted the package.\n\n- If the cancellation was approved before the carrier acceptance scan, and payment had already been captured, the seller refunds the captured item price and the captured outbound shipping fee.\n- If the package is already on its way, that “void before carrier acceptance scan” rule does not apply to that package.\n\nFor already shipped items, the refund policy says original shipping fees are generally non-refundable when the customer returns due to a change of mind, and refundable when the seller is responsible for the issue. However, I do not see a specific rule in the provided documents that guarantees a shipping-fee refund for cancelling only part of an order after the package has already shipped.\n\nSo I cannot confirm that the shipping fee would be refunded in your specific case. This may require further confirmation from customer support. If you can confirm whether the cancellation was requested before the carrier acceptance scan, I can help clarify further.\n\nSources:\n- cancellation_policy.md > Cancellation Policy > 1. Void before the Carrier Acceptance Scan\n- refund_policy.md > Refund Policy > 2. Refund Amount",
+    "error": null
+  },
+  {
+    "test_id": "CAN-001-T68",
+    "query": "I paid one delivery fee for the whole order. How is shipping refunded if only part of it is cancelled?",
+    "retrieved_chunks": [
+      {
+        "heading": "Refund Policy > 2. Refund Amount",
+        "text": "- For an approved full refund, the customer ... must be confirmed before the refund is processed.",
+        "score": 0.8111417889595032
+      },
+      {
+        "heading": "Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+        "text": "A customer may terminate an unshipped order by ... it for failing to use the word \"void.\"",
+        "score": 0.752759575843811
+      },
+      {
+        "heading": "Warranty Policy > 5. Shipping Costs after a Decision",
+        "text": "- If the support team approves claim code ... This policy does not itself move the money.",
+        "score": 0.7453001141548157
+      },
+      {
+        "heading": "Refund Policy > 1. Refund Eligibility",
+        "text": "Customers may receive a refund under the following ... subject to the applicable return and after-sales policies.",
+        "score": 0.7373887300491333
+      },
+      {
+        "heading": "Damaged, Missing, and Incorrect Items Policy > 10. Who Pays after the Cause Is Confirmed",
+        "text": "Do not pick a remedy from this section ... report under Section 2 for that replacement only.",
+        "score": 0.7369078993797302
+      }
+    ],
+    "answer": "Based on the provided policy documents, I cannot give a confirmed amount for how your single delivery fee would be refunded if only part of the order is cancelled.\n\nThe Refund Policy says that partial refund amounts are determined according to the affected items and the circumstances of the case. It also says original shipping fees are refundable when the seller is responsible, but generally non-refundable for a customer change-of-mind return. However, it does not specifically explain how to split one delivery fee when only part of an order is cancelled.\n\nThe Cancellation Policy states that for a void before carrier acceptance scan, the seller refunds the captured item price and the captured outbound shipping. But that section appears to address terminating an unshipped order as a whole, not a partial cancellation.\n\nBecause the documents do not clearly cover a partial cancellation with a single shipping fee, this specific shipping refund would need further confirmation from customer support.\n\nSources:\n- refund_policy.md — Refund Policy > 2. Refund Amount\n- cancellation_policy.md — Cancellation Policy > 1. Void before the Carrier Acceptance Scan",
+    "error": null
+  }
+]
