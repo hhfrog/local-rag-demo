@@ -5,6 +5,7 @@ from app.rag.embedder import Embedder
 from app.rag.loader import DocumentLoader
 from app.rag.chunker import Chunker
 
+dims = 384
 
 class TestEmbedder(unittest.TestCase):
 
@@ -36,7 +37,7 @@ class TestEmbedder(unittest.TestCase):
 
         for chunk in results:
             self.assertIn("embedding", chunk)
-            self.assertEqual(len(chunk["embedding"]), 384)
+            self.assertEqual(len(chunk["embedding"]), dims)
             self.assertTrue(all(isinstance(x, float) for x in chunk["embedding"]))
 
     def test_metadata_preservation(self):
@@ -59,7 +60,7 @@ class TestEmbedder(unittest.TestCase):
 
         # 检查所有 Chunk 都成功生成向量
         for result in results:
-            self.assertEqual(len(result["embedding"]), 384)
+            self.assertEqual(len(result["embedding"]), dims)
 
     def test_empty_input(self):
         """测试空输入"""
