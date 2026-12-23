@@ -1,5 +1,6 @@
 
 import os
+import httpx
 
 from dotenv import load_dotenv
 from openai import OpenAI
@@ -20,12 +21,15 @@ class Generator:
 
         if not self.base_url or not self.model_id:
             raise ValueError("LLM_BASE_URL or LLM_MODEL_ID is not configured.")
+        # 判断是不是本地地址
+        is_local = any(host in self.base_url for host in ["localhost", "127.0.0.1"])
 
         # 初始化 DeepSeek API 客户端
         self.client = OpenAI(
             api_key=self.api_key,
             base_url=self.base_url,
-            timeout=self.timeout
+            timeout=self.timeout,
+            http_client=httpx.Client(trust_env=not is_local)  # 本地地址不走代理
         )
 
         self.logs = []
